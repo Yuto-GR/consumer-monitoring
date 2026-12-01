@@ -1,22 +1,6 @@
-更新日時: 2026年12月1日（火）04:53 JST
+更新日時: 2026年12月1日（火）21:40 JST
 
 【ニュース】
-
-○11月27日 [地方と東京、税収巡り溝 一極集中是正策、都知事は反対 - 全国のニュース](https://news.google.com/rss/articles/CBMiVkFVX3lxTE93bWFSSDFwY0w4NVFqcTM3QTd0NEd2d2MxVkY2YU1QODl6ZlhNVC1OdFBDTFpCZUExMzB0c3J3eVRVS19Za2kzV3RONU9ucHBac0RQU213?oc=5) 佐賀新聞
-
-○11月27日 [地方と東京、税収巡り溝 一極集中是正策、都知事は反対](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9hOUVsRkFlcXVfaG9oVTE0WVJfQlFHQnFZQ3hWbEVSNnF6QXZfbURYcW0tSmNBWEFNVGpqMU1jRXJTckpRVW5BZ1BDQnNaTE44cGpJSXJubm1RV1ZUdXY3X3pHWThqZFR0?oc=5) 南日本新聞
-
-○11月27日 [全国知事会議、税収の偏在是正巡り紛糾 小池都知事が2年ぶり出席](https://news.google.com/rss/articles/CBMibEFVX3lxTFBxS1lPOVNmYl84clhNZVBSMVBDQTJ2d1lxYlhWWHhmOWRRM19zbmdBNEpTWW1XRGhoeEdLNE90WWJXYTJCVHBza25raU04T20yT0NHWkpsdmtBY3U4TktvMUpFOE9LX3pua0Vxeg?oc=5) 日本経済新聞
-
-○11月27日 [小池都知事、全国知事会の議論を批判「東京を相手に闘う知事会」「都税を狙う不合理な措置には断固反対」](https://news.google.com/rss/articles/CBMiZkFVX3lxTE1uXzczaDVkVjc5LVZKUnkzdTNnOEEzNkhrYjZpV2NtSDV6cDJZNDJOajhjRzJac3M2c0lVQ2lxa1RrNzc5cVhkQW5YN0dNSS0xUU5QOUNQV3FYWVZqbzBxc3dJWVVrQQ?oc=5) 読売新聞
-
-○11月27日 [旧こどもの城跡地周辺「智の創造拠点」へ 小池百合子知事「図書館は世界である種のブーム」](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9zSU0xc0lkRVlXM2h3eHBJQnc4NkdpTzZRQWI4OHV4ck5DQ2hvbnN5SV8yNGpiVnhuZEpiWEp4Z1hERTVwLVg4MmNaVVBjLTdrUmtj?oc=5) 東京新聞
-
-○11月27日 [知事会は「東京を相手に闘っている」 小池都知事が発言、異論相次ぐ 「東京都」 「予算・税制」](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE83ajE1X29PNlp1dzBfTmlFc0VNM1pRSlgxNmZFNWdGcjIyNWw0T0FaNTZmdmRrVWEyZEdBcFpUTGJFenFOWU9KaDd6N1YzZ0pqaktiaEp5SzZQRy1YaEY3SS1kY3RkdWc?oc=5) 朝日新聞
-
-○11月27日 [発言する小池都知事](https://news.google.com/rss/articles/CBMiUEFVX3lxTE1Fbll1NmZFRWF5WEtCTUgzckpoQW5hMHF6RkdvaS1SZG9xUGM2U1V4RHZoNEtudENMTElleUkyQmtfajdGVnRfdktfU1RaS3o3?oc=5) 佐賀経済新聞
-
-○11月28日 [地方と東京、税収巡り溝 一極集中是正策、都知事は反対](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA2eUJxZ2R2eEhWYTlTd3o2Y3RCeEZHclg4ZW1MSEE3Wk16YTdmWnlMWFl3dnplNFIwdms0b1VBcWFBMmloN0ZsZ24zLUVTUlVwMGdwbm9ESXJxLWU3VzJkV2I2SUs0N2M?oc=5) 山陽新聞
 
 ○11月28日 [「東京相手に戦う知事会としか映らない」…小池百合子知事が税収の偏在是正を言われて不満隠さず](https://news.google.com/rss/articles/CBMiU0FVX3lxTFB3MDctbldaNG1vVFcxRWxCMGZDTHFkT1hEUmF1R1J4T05YQVJvSkNOcmU5Vnl5VjI1UlFWSldoQi1ocWtYUF9JMFQycmoyaHRmSkpN?oc=5) 東京新聞
 
@@ -30,9 +14,17 @@
 
 ○11月30日 [小池百合子 若いころから人と違う道を選んできた （3ページ目）](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1mS09GVElFOFNQRDhlS1Y5Z21wWXZhS2xIc0JmSjlwNXFnUjZlaHBJUFhIbThkYzMxM29zbS15dzRReFBEWWhwMkhKRzBiTVhwS2RZWVN2RmVaRG9fenhv?oc=5) 日本経済新聞
 
+○11月30日 [新たなアニメの祭典「日本アニメアワード」2027年に始動 小池百合子都知事「東京都は、アニメとその担い手の皆様を、これからも力強く応援してまいります」](https://news.google.com/rss/articles/CBMiYEFVX3lxTE9GSEU1UGdiOWNxNzJUWmRxRTFtODNycmVkT3E0LW9jdjZ0eldHRUsyY3JkQ1EwZWFpNWVjdUtsQktvUDJxTTh2TFkxRTFnQ3VlWC1Wby1HSlRDbl9ialI2Rw?oc=5) 山陽新聞
+
+○12月1日 [都知事所信表明 避難所のレジリエンス強化に前倒しで着手](https://news.google.com/rss/articles/CBMigAFBVV95cUxQWWNZZk9mN19fSVpheXJqbkxaOE1jUXdrOVRFckdLSlRmY0JyN1N4T1A2ak1fTnYxbEIycUYzVlN2WlV1UjZXandVVDM1Y3BUcUN3Y2o5YkFKZHhUMXJEZUZ4X1c2YmdZdkFuUWE2cTZUS2tNV3dtdlgyZi1pS21ueA?oc=5) 建通新聞
+
+○12月1日 [小池都知事、スタートアップ支援や民泊条例の制定検討 都議会で表明](https://news.google.com/rss/articles/CBMibEFVX3lxTE1tUFFfNG1QejV2U0hiY0VZVW5qcFlmOGZNYXE1X2ZWSER6Z3JhRXRuZGQ5XzdqS0prYVBQY0luU1VxUUtDNjJhSUZ2amc5cVlrNnpfb0hMOV9yZEtaMkg0OFJtSVhEZmtHNnQ3QQ?oc=5) 日本経済新聞
+
 【東京都知事（小池百合子）】
 
-該当データなし
+○12月1日　[各種団体からの東京都予算に対する知事ヒアリングの実施について](https://www.metro.tokyo.lg.jp/information/press/2026/10/2026102104)
+
+○12月1日　[「監査結果に基づき知事等が講じた措置」の報告について](https://www.metro.tokyo.lg.jp/information/press/2026/12/2026120105)
 
 【東京都議会】
 
