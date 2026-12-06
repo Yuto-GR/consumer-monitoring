@@ -1,10 +1,6 @@
-更新日時: 2026年12月6日（日）01:02 JST
+更新日時: 2026年12月6日（日）13:35 JST
 
 【ニュース】
-
-○12月2日 [東京：民泊対策強化へ条例検討 小池知事所信表明：地域ニュース](https://news.google.com/rss/articles/CBMic0FVX3lxTFBRck5mWTEtYVRfcUVyYnZsY2RNRkR3RkQzdjY5WDdaODNicFVSWGk2RUc3VlBMRzQwVWxQRUk1NmF3NlRQQk1Zbng4Q2dnd0ZhTVVUWkUyWk9jdE9nM085Ti03eDE5ZEZGaHlJbHVyUElTRjA?oc=5) 読売新聞
-
-○12月2日 [東京都が「民泊」規制条例を検討へ 騒音やゴミ出しトラブル増加を受けて小池知事「実効性ある対策を」](https://news.google.com/rss/articles/CBMiU0FVX3lxTE83WkpEcFFVMUxVWUlLOHFva1N5SW12cjlHMW1CZWtWU0lYRkFyMzBvdmVlS1pIQUI3Y1o4dENHUFR0c3NwNDhUaWdpTjJBQ0IwNllZ?oc=5) 東京新聞
 
 ○12月3日 [待機児童問題のために新都知事がすべき8つのこと](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBrdWdMNEJLbmk1dkl1U3IwNG1TckRTS1ZHSk5kVE82NVlKTXFHS1ZsaHN6OUFnWW1xc1ZSWV9sWFdVUW1henowTHJYVjdSd1VmdmJjeFBzdTZhZw?oc=5) 日本経済新聞
 
@@ -17,6 +13,8 @@
 ○12月4日 [小池都知事、２３区内の大学定員増制限は「亡国の規制」「東京抑えると地方が伸びるという発想から脱却を」](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9jem9QMlhSN2cwei0zSE1RN3BYZG5MYnBuNUpaRUYzUWR2SkNWY2hKX2diT0xraWtsejRvZ0Jndy1oT25EZ0x4ZWtaLV9TMWM1VXh3YkpxaERPbEluNU5vVWQ0Q2Zldw?oc=5) 読売新聞
 
 ○12月4日 [小池都知事、全国知事会は「自治省OB会」 税収の偏在是正巡り](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBES1FpTU81Y0ZXQ2RkM191amZEbWdvRzMzb3ZpRjRWdWRQY0UxNVR4c0RnYWliaEk3NlQ0QnhyMk51NG5adE95eC01cjgyT2lMR09Pd191ZXMzRXk2cGZKYk5zdi1tc3M5?oc=5) 毎日新聞
+
+○12月4日 [「地方の成長につながらず」 税収偏在是正策巡り都知事 - 全国のニュース](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBQUHU0MmFWd0d2TmgyZzhCalFXOXNUQ0NnNDUwaExaYWJ0RWpZOXNLbWJyMVg0RTA2NHBnWUFGbl9udl91cS1xa0JNT2NkUHRkX2Q4cEpR?oc=5) 佐賀新聞
 
 ○12月4日 [「地方の成長につながらず」 税収偏在是正策巡り都知事](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5BNGtoYmdmZWdPM0pUMWdZOEJEdHNSTHNWbmpYdmI4Qkk1MElSajUtTDY1NHItMEtmOGttNk1ieUtyYjNONWhTOVNpUjRBNUNIRUZJMXZSblVRUUVSMU9rT2ExMXB3RjQ?oc=5) 南日本新聞
 
@@ -40,13 +38,17 @@
 
 ○12月4日 [「かの国は朝から晩まで抗日映画」小池都知事、突き落とし事件で言及 「東京都」](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9PYWRDUHZ2SHUza3NGTVp4dlZPaldGc21BWEc4djhic1hCc2hLSTlEY2VMdDlCcEJ2RjlocGdNekxDYmpmNkNJMjB1VUNqY1VEREtKRm5TTk1NOGIxT3E3b1A1ZldzYWM?oc=5) 朝日新聞
 
-○12月5日 [地方交付税「見直し必要」 小池都知事インタビュー](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1waWljQm4yTUYtT1pfYnIyanhVNDZ5eGVUYy1JbS1yaXpleHhLcllLWGdYNTV5WnhVMldsUVo5MlJfQUVTRndDRkdrSzZfS2U5U1AzT3JsdndkNFdGcVpKeUNsQQ?oc=5) 読売新聞
-
 ○12月5日 [税収 是正すべき偏在ない 小池都知事に聞く](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1BN1VYczliTHpyN0xUMHpXNG5iaW1xSFVlb2xwbTk1UDd2b05iVXJ2dzZZNDFSQk83THVCX1pZX3pmT1RESk5oZ19IOHRDVENtSVVwd3ZTc3R0WTNBdG9XcGdZOA?oc=5) 読売新聞
+
+○12月5日 [地方交付税「見直し必要」 小池都知事インタビュー](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1waWljQm4yTUYtT1pfYnIyanhVNDZ5eGVUYy1JbS1yaXpleHhLcllLWGdYNTV5WnhVMldsUVo5MlJfQUVTRndDRkdrSzZfS2U5U1AzT3JsdndkNFdGcVpKeUNsQQ?oc=5) 読売新聞
 
 ○12月5日 [令和8年8月8日に婚姻届提出者が列 小池百合子東京都知事＆婚活アドバイザーの植草美幸さんが明かす](https://news.google.com/rss/articles/CBMiZEFVX3lxTE82UE9JZl9Sc2l6ZnByZjRsRU42VkxXSmpWa0tPc3JjS1BvRG1iYXFrLUlFbE1iYWtEZUl5QjVTMTc0X1piMHpFaWNEblowQ3pQWXJCN2UxSWZHbFBsby1PMFUtVkI?oc=5) 山陽新聞
 
 ○12月5日 [成績 台東学童都知事杯（12月5日）](https://news.google.com/rss/articles/CBMiU0FVX3lxTFA1ZURQRXNONUVQMEhGY3dHSWxyc0EweEFLa3ZTTm9iLWdGclo0Y1RlZktscEcwLS11SDN3Y3RoaFQ5bGRuUWNQU19fWktDdnZIbFFr?oc=5) 東京新聞
+
+○12月6日 [小池百合子知事、福祉の魅力伝える再現ドラマに感銘「みんなの心が動いたエピソードが星の数ほど増えるように」](https://news.google.com/rss/articles/CBMiaEFVX3lxTE0wclFDU0ZaRGtxNlZnMFRFWmFfSUt5aHBrd0JPTlRGbkNlOHE1XzhCdXRpbjRvNThTaVJnOUxGclZHa3prVGk0NkdKVmp2MDc1NG5vOFlFTXE5eC1RSndtLTdzYWUyTWlP?oc=5) 山陽新聞
+
+○12月6日 [令和8年8月8日に婚姻届提出者が列 小池百合子東京都知事＆婚活アドバイザーの植草美幸さんが明かす](https://news.google.com/rss/articles/CBMigwFBVV95cUxNYVV2NzJxRWtER053WkR1UEV1bU53V0JIQ3ZvNFo3N2NIUkdyZi1TRnVSVjFJSjcwUzVPcHpPNmQyZllybWlMUjlGX0otOTVUWHA0OVluMzAySjAzSENIa3c0UG9EaF9oaFNOUnZNejZXdlRiTERhb196U2JBMnJVNlNvMA?oc=5) 山陽新聞
 
 【東京都知事（小池百合子）】
 
