@@ -1,10 +1,6 @@
-更新日時: 2026年12月7日（月）01:04 JST
+更新日時: 2026年12月7日（月）13:54 JST
 
 【ニュース】
-
-○12月3日 [待機児童問題のために新都知事がすべき8つのこと](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBrdWdMNEJLbmk1dkl1U3IwNG1TckRTS1ZHSk5kVE82NVlKTXFHS1ZsaHN6OUFnWW1xc1ZSWV9sWFdVUW1henowTHJYVjdSd1VmdmJjeFBzdTZhZw?oc=5) 日本経済新聞
-
-○12月3日 [アラサー女性が闘う小池百合子を支持する理由](https://news.google.com/rss/articles/CBMiekFVX3lxTE9SbmJ6TzlOa285dnBjeG9vOWd3bVZIYVNMaXF5aDRnVjZFMXdyNUJjakU5VURURFowSnR3Umw5X0tIMWZyQlNDY0lWa3NQV0dDcktseGU5LUxlRWs1VDlJNkVzTDMxYng4QXlOSVFqdHJGWHZ6RXJpOHBR?oc=5) 日本経済新聞
 
 ○12月4日 [小池百合子「女性たちよ、ファースト・ペンギンに！」](https://news.google.com/rss/articles/CBMiekFVX3lxTFBIXzZqMm5DamFZSFBhaFNSc0lUb24wcHJVX1B1OElZTGlTeE9tTzEzSFFqTU10T0ttWmZ1UGlJajRVelk5NTk2Q0xIOTZRWFFrTERmdk9iOTltVHJ4Z19Eek9kcUNVR1FINXFQQWFTa20xdkxiblJ6UVRR?oc=5) 日本経済新聞
 
@@ -14,7 +10,9 @@
 
 ○12月4日 [小池都知事、全国知事会は「自治省OB会」 税収の偏在是正巡り](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBES1FpTU81Y0ZXQ2RkM191amZEbWdvRzMzb3ZpRjRWdWRQY0UxNVR4c0RnYWliaEk3NlQ0QnhyMk51NG5adE95eC01cjgyT2lMR09Pd191ZXMzRXk2cGZKYk5zdi1tc3M5?oc=5) 毎日新聞
 
-○12月4日 [「地方の成長につながらず」 税収偏在是正策巡り都知事](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5BNGtoYmdmZWdPM0pUMWdZOEJEdHNSTHNWbmpYdmI4Qkk1MElSajUtTDY1NHItMEtmOGttNk1ieUtyYjNONWhTOVNpUjRBNUNIRUZJMXZSblVRUUVSMU9rT2ExMXB3RjQ?oc=5) 南日本新聞
+○12月4日 [「地方の成長につながらず」 税収偏在是正策巡り都知事 - 全国のニュース](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBQUHU0MmFWd0d2TmgyZzhCalFXOXNUQ0NnNDUwaExaYWJ0RWpZOXNLbWJyMVg0RTA2NHBnWUFGbl9udl91cS1xa0JNT2NkUHRkX2Q4cEpR?oc=5) 佐賀新聞
+
+○12月4日 [「地方の成長につながらず」 税収偏在是正策巡り都知事](https://news.google.com/rss/articles/CBMiaEFVX3lxTFA5aGN1YWNOcmZ2UFZLeEFDbjZGSWFlRVktYTlycEtHanhBbmhTN285aGk0WHU3U1dfN25MSDZFa2xiYlB5a0hJa0d4RnNzY2RLbDNDdExDREZuelRrVUVHY21yMmY3SjdU?oc=5) 南日本新聞
 
 ○12月4日 [アラサー女性が闘う小池百合子を支持する理由 （2ページ目）](https://news.google.com/rss/articles/CBMif0FVX3lxTE0tMHpyZ09vYVBDUTV3UDNhLWtCbjJOY2lsLTRyZ3M3TEVzRGUxTjFsM2NUalZuU04zSjRhTkdoZHhQeC1BUUszS0ZpMnNRS2wzRW9oOGVaNDlleWk0YzNIb3J4LUhOeTFsNzlMX2RPclJZc2xRcWRHQ3VWQllGcFk?oc=5) 日本経済新聞
 
@@ -28,7 +26,11 @@
 
 ○12月4日 [小池百合子 若いころから人と違う道を選んできた （3ページ目）](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1mS09GVElFOFNQRDhlS1Y5Z21wWXZhS2xIc0JmSjlwNXFnUjZlaHBJUFhIbThkYzMxM29zbS15dzRReFBEWWhwMkhKRzBiTVhwS2RZWVN2RmVaRG9fenhv?oc=5) 日本経済新聞
 
+○12月4日 [JR馬喰町駅ホーム突き落とし、小池都知事「朝から晩まで抗日映画」](https://news.google.com/rss/articles/CBMibEFVX3lxTE5ZT18xV2RabTNjTVFjam1GUEhETHFsZURWdENoclV1U25BQ2RJVnBYRXFaMjZsR2xVTTZCTG41TFlMZHVsVEdvakJRMm5DMWxBTTFWSXk0clVIZEFGMHo0RWtSV0M0LTFZOXhfNA?oc=5) 日本経済新聞
+
 ○12月4日 [小池百合子知事「100年こんなのを続けていたら、死んじゃいますよね、国が」 23区の大学定員規制](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5xR1BOSGU5RXp1cWlQWnZKT3RxdFZoSzA2RUZEVi0yOFZETUFJdkt6cnFBNy1QcTV5S0FqVGhWaEd5c25XTWVvV1M2OEFlaG1VQ29J?oc=5) 東京新聞
+
+○12月4日 [小池百合子知事インタビュー詳報…税収「是正すべき偏在はない」、２３区の大学定員規制「国家の衰亡につながる」](https://news.google.com/rss/articles/CBMiZkFVX3lxTFB5eHZVYTRHbjh6YlBFYXRMZVV0N3lnX0ZLOW54UVNoNDE4d1c2NDJYb1cxSm9BQnpmUTR6a1ZJNHFJTXJYT0VycmcxTmdoTG5uQmZuU0REOTBlWlF5SGc3YmxyTnF6Zw?oc=5) 読売新聞
 
 ○12月4日 [「かの国は朝から晩まで抗日映画」小池都知事、突き落とし事件で言及 「東京都」](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9PYWRDUHZ2SHUza3NGTVp4dlZPaldGc21BWEc4djhic1hCc2hLSTlEY2VMdDlCcEJ2RjlocGdNekxDYmpmNkNJMjB1VUNqY1VEREtKRm5TTk1NOGIxT3E3b1A1ZldzYWM?oc=5) 朝日新聞
 
@@ -39,8 +41,6 @@
 ○12月5日 [令和8年8月8日に婚姻届提出者が列 小池百合子東京都知事＆婚活アドバイザーの植草美幸さんが明かす](https://news.google.com/rss/articles/CBMiZEFVX3lxTE82UE9JZl9Sc2l6ZnByZjRsRU42VkxXSmpWa0tPc3JjS1BvRG1iYXFrLUlFbE1iYWtEZUl5QjVTMTc0X1piMHpFaWNEblowQ3pQWXJCN2UxSWZHbFBsby1PMFUtVkI?oc=5) 山陽新聞
 
 ○12月5日 [成績 台東学童都知事杯（12月5日）](https://news.google.com/rss/articles/CBMiU0FVX3lxTFA1ZURQRXNONUVQMEhGY3dHSWxyc0EweEFLa3ZTTm9iLWdGclo0Y1RlZktscEcwLS11SDN3Y3RoaFQ5bGRuUWNQU19fWktDdnZIbFFr?oc=5) 東京新聞
-
-○12月5日 [新たなアニメの祭典「日本アニメアワード」2027年に始動 小池百合子都知事「東京都は、アニメとその担い手の皆様を、これからも力強く応援してまいります」](https://news.google.com/rss/articles/CBMib0FVX3lxTFBQMGpreThHYldVQndrWHF4TTN6bjJaTVdEOEhxS0E2V3ZReDZaejBWbXlUdTg5dnREZk5OdzhUNWpuME1pNnhJdndVNFMyT2hnU2hndzA5bURRTUdJRnRwZVUtTnNzOVhqWjhBREZDSQ?oc=5) 山陽新聞
 
 ○12月6日 [小池百合子知事、福祉の魅力伝える再現ドラマに感銘「みんなの心が動いたエピソードが星の数ほど増えるように」](https://news.google.com/rss/articles/CBMiaEFVX3lxTE0wclFDU0ZaRGtxNlZnMFRFWmFfSUt5aHBrd0JPTlRGbkNlOHE1XzhCdXRpbjRvNThTaVJnOUxGclZHa3prVGk0NkdKVmp2MDc1NG5vOFlFTXE5eC1RSndtLTdzYWUyTWlP?oc=5) 山陽新聞
 
