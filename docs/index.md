@@ -1,24 +1,12 @@
-更新日時: 2026年12月8日（火）05:26 JST
+更新日時: 2026年12月8日（火）17:51 JST
 
 【ニュース】
-
-○12月4日 [小池百合子「女性たちよ、ファースト・ペンギンに！」](https://news.google.com/rss/articles/CBMiekFVX3lxTFBIXzZqMm5DamFZSFBhaFNSc0lUb24wcHJVX1B1OElZTGlTeE9tTzEzSFFqTU10T0ttWmZ1UGlJajRVelk5NTk2Q0xIOTZRWFFrTERmdk9iOTltVHJ4Z19Eek9kcUNVR1FINXFQQWFTa20xdkxiblJ6UVRR?oc=5) 日本経済新聞
-
-○12月4日 [小池都知事、２３区内の大学定員増制限は「亡国の規制」「東京抑えると地方が伸びるという発想から脱却を」](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9jem9QMlhSN2cwei0zSE1RN3BYZG5MYnBuNUpaRUYzUWR2SkNWY2hKX2diT0xraWtsejRvZ0Jndy1oT25EZ0x4ZWtaLV9TMWM1VXh3YkpxaERPbEluNU5vVWQ0Q2Zldw?oc=5) 読売新聞
-
-○12月4日 [小池都知事、全国知事会は「自治省OB会」 税収の偏在是正巡り](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBES1FpTU81Y0ZXQ2RkM191amZEbWdvRzMzb3ZpRjRWdWRQY0UxNVR4c0RnYWliaEk3NlQ0QnhyMk51NG5adE95eC01cjgyT2lMR09Pd191ZXMzRXk2cGZKYk5zdi1tc3M5?oc=5) 毎日新聞
-
-○12月4日 [アラサー女性が闘う小池百合子を支持する理由 （2ページ目）](https://news.google.com/rss/articles/CBMif0FVX3lxTE0tMHpyZ09vYVBDUTV3UDNhLWtCbjJOY2lsLTRyZ3M3TEVzRGUxTjFsM2NUalZuU04zSjRhTkdoZHhQeC1BUUszS0ZpMnNRS2wzRW9oOGVaNDlleWk0YzNIb3J4LUhOeTFsNzlMX2RPclJZc2xRcWRHQ3VWQllGcFk?oc=5) 日本経済新聞
-
-○12月4日 [小池都知事、23区大学定員規制は「亡国の規制」 知事会に対抗姿勢](https://news.google.com/rss/articles/CBMibEFVX3lxTE9TUFNZTEVvX2o1ZHQwT216QlcyUnNtLWU3NUlaZGpTckV6b196UjU4bXRxZ1FyVG5GU2dQa1VuUGl5N2tFaXFQUkpjdG9NRkwyVEoyTTVnMWZJNXlsNDRnNWtyc2lvVEN1c1FDQw?oc=5) 日本経済新聞
 
 ○12月4日 [都知事「朝から晩まで抗日映画」 突き落とし事件で](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBRN1lIMjhvVkl1Y2VGbHZKNUMwV3JSTFhtSWRMcWNsZ3BRblNYS3ZuUTl4dk5KckpYU0lPQ3FyR0V5U0U5cTlWcWhhVUdqbWZN?oc=5) 日本海新聞
 
 ○12月4日 [小池百合子知事「朝から晩まで抗日映画」「かつて子どもがあやめられ…」突き落とし事件に中国を結びつけ言及](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBCbmRwN2FKamRUZzVhdlNXWDhRdURGY2lBaW5PdjZmcFRTekVTS3FiR3VlT0ZBVEo3SW9QMmRtNGdMOEFmemx3c0NWSmVnV3BDb21F?oc=5) 東京新聞
 
 ○12月4日 [小池都知事「ホームドア設置の前に犯罪だ」 馬喰町駅事件受け](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9xQ09ERXBwZUs0U2ktNklRN2U5ZGVFZHp0WHJ3WVhLU2YtaDdQOEFfTUdXbkZYTTM5M1N6WjB5QUJoN3RYTG9FcERCWHpld3M5ck9xcTF4Yno5THA3bHlFdGpiM0FueHlS?oc=5) 毎日新聞
-
-○12月4日 [小池百合子 若いころから人と違う道を選んできた （3ページ目）](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1mS09GVElFOFNQRDhlS1Y5Z21wWXZhS2xIc0JmSjlwNXFnUjZlaHBJUFhIbThkYzMxM29zbS15dzRReFBEWWhwMkhKRzBiTVhwS2RZWVN2RmVaRG9fenhv?oc=5) 日本経済新聞
 
 ○12月4日 [JR馬喰町駅ホーム突き落とし、小池都知事「朝から晩まで抗日映画」](https://news.google.com/rss/articles/CBMibEFVX3lxTE5ZT18xV2RabTNjTVFjam1GUEhETHFsZURWdENoclV1U25BQ2RJVnBYRXFaMjZsR2xVTTZCTG41TFlMZHVsVEdvakJRMm5DMWxBTTFWSXk0clVIZEFGMHo0RWtSV0M0LTFZOXhfNA?oc=5) 日本経済新聞
 
@@ -32,8 +20,6 @@
 
 ○12月5日 [税収 是正すべき偏在ない 小池都知事に聞く](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1BN1VYczliTHpyN0xUMHpXNG5iaW1xSFVlb2xwbTk1UDd2b05iVXJ2dzZZNDFSQk83THVCX1pZX3pmT1RESk5oZ19IOHRDVENtSVVwd3ZTc3R0WTNBdG9XcGdZOA?oc=5) 読売新聞
 
-○12月5日 [令和8年8月8日に婚姻届提出者が列 小池百合子東京都知事＆婚活アドバイザーの植草美幸さんが明かす](https://news.google.com/rss/articles/CBMiZEFVX3lxTE82UE9JZl9Sc2l6ZnByZjRsRU42VkxXSmpWa0tPc3JjS1BvRG1iYXFrLUlFbE1iYWtEZUl5QjVTMTc0X1piMHpFaWNEblowQ3pQWXJCN2UxSWZHbFBsby1PMFUtVkI?oc=5) 山陽新聞
-
 ○12月5日 [成績 台東学童都知事杯（12月5日）](https://news.google.com/rss/articles/CBMiU0FVX3lxTFA1ZURQRXNONUVQMEhGY3dHSWxyc0EweEFLa3ZTTm9iLWdGclo0Y1RlZktscEcwLS11SDN3Y3RoaFQ5bGRuUWNQU19fWktDdnZIbFFr?oc=5) 東京新聞
 
 ○12月5日 [小池都知事 女性が力を発揮できる環境を整えたい](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5OelhBckYxNklSOVBXZG9yV2g0cTZrSldyeHUxOTB4UnVQXzNQaEt0X1J3a3F5dUh1aGlmZjdNWUlTeVVfTHA4QjR3anl4Y0ZPT3RPdXpKWGEzQQ?oc=5) 日本経済新聞
@@ -44,11 +30,25 @@
 
 ○12月6日 [新たなアニメの祭典「日本アニメアワード」2027年に始動 小池百合子都知事「東京都は、アニメとその担い手の皆様を、これからも力強く応援してまいります」](https://news.google.com/rss/articles/CBMihgFBVV95cUxQQ1hkOTlrVG1kTDE2aE9SMUk0M3oxaEtGQUc1RTBaeFgtT0x2YTFRYnBTQWZXdzNEVVN1RGxnd0VnYUVwd0lyOGt6Nkp2Qks1RElYbFI5ZE13RTA3SzRfZDd5UXY2aUk2bTJ1ZTJaQklMZXVhMmtzTmk4ZlVPUE9nYnBQRTB5UQ?oc=5) 山陽新聞
 
+○12月6日 [小池百合子 若いころから人と違う道を選んできた （3ページ目）](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1mS09GVElFOFNQRDhlS1Y5Z21wWXZhS2xIc0JmSjlwNXFnUjZlaHBJUFhIbThkYzMxM29zbS15dzRReFBEWWhwMkhKRzBiTVhwS2RZWVN2RmVaRG9fenhv?oc=5) 日本経済新聞
+
 ○12月6日 [成績 台東学童都知事杯（12月6日）](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBsTEg0UVowclUyeFNtVVNHcEhuaFotcGozMUxoOXlFaEoyWkg4X2FBOXFUb0hfYTFRS3lRcjFCXzV2ZHEzWGYyYkIxejFzRmVEOFU4?oc=5) 東京新聞
 
 ○12月6日 [成績 台東学童都知事杯（12月6日）](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ibmh5RzlfZzE5VDBHdFdYMmN2MTVHN3E5MVNoc2ExLWRQRGxtWjRkSG1ZNlN6Y3VpOVRlZVBUT081R04xNWoxZjU4TG1HY3dKNTFINUNsV2tqVF92bjJITkwtZmY?oc=5) 東京新聞
 
+○12月7日 [「地方の成長につながらず」 税収偏在是正策巡り都知事](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9LMWRRN3gwbHlaVFN4T1hMd0dtTmlXc25YaWFjdGtNa2FjN19zeDdwTDhGOGtBSjNaZEIydW1NMkE0Tkc5M21RUjNtYnQzT0t2SUdQbUp3dlQ0cG9TY19GTTdBM25LRzVa?oc=5) 山陽新聞
+
 ○12月7日 [小池都知事の「かの国」発言 日中友好協会が抗議「ヘイトを助長」 「東京都」](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBJUm5EdUY1U1hBeW5CSTBzckptTENiaWFCTUc3T05GX2RneUhhNGUwOVh5SlVpMTFSTWo4NEMtVUgzOUZjMWlEN1I0ZWI2N1lXa21IRnpNdndYYV9DRlpQYXdPTjJrVkU?oc=5) 朝日新聞
+
+○12月7日 [中国、都知事発言に反論 突き落とし事件は「遺憾」 - 全国のニュース](https://news.google.com/rss/articles/CBMiVkFVX3lxTE82MVRZeG8yWTktZkpINDViMHZyOHZ3aHFPNjdfMEdBbDBFN0FxaXRSaGhTci1XTjNjemFxUUM1Z3pQbWFkOV9VdjdnYmZSekp1eUpneE93?oc=5) 佐賀新聞
+
+○12月7日 [中国、都知事発言に反論](https://news.google.com/rss/articles/CBMieEFVX3lxTE4tamhQV3NiSXM1bjliSkx1RGlSVzc0THRjZWI3bjRCY0ZrUUFPcUpCdmhwX0JUSmlMaW85YXBCRmVsX0pEdDk5QlZzenlQSEFremhpVWwyenZXb1JqdzNMZ2hCVGVzaVlUSnBxZlVPTDdvYWNRUWRUWtIBhAFBVV95cUxNVVd0dGc2ZHdCbXVWeXNabGRfSHgtUjVJc1dDMFNrRGlUMW5rbk9CNms3OVpqRjRRWTFiVE1HM0djcDltMjhDOUZObmVfcXprblN4QmxvMzlaX3B6U19zSURXM29nblBuUkJpd09ndWFRaXFsVHU3X3AyY0ZXSDlRWlFOd04?oc=5) 大分合同新聞
+
+○12月7日 [日中友好協会が抗議声明 都知事発言「差別的」 - 全国のニュース](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBha0ROeUEySVdsZGRoZEIwcXZ2T1A0UU5XcU01Y3RmTTEwQUFRelNYQnZvZEN6TUhIblhYLUR3T2U5TEhOUHd6bVpzYlRqVXU3a1ExeFh3?oc=5) 佐賀新聞
+
+○12月8日 [令和8年8月8日に婚姻届提出者が列 小池百合子東京都知事＆婚活アドバイザーの植草美幸さんが明かす](https://news.google.com/rss/articles/CBMiZEFVX3lxTE82UE9JZl9Sc2l6ZnByZjRsRU42VkxXSmpWa0tPc3JjS1BvRG1iYXFrLUlFbE1iYWtEZUl5QjVTMTc0X1piMHpFaWNEblowQ3pQWXJCN2UxSWZHbFBsby1PMFUtVkI?oc=5) 山陽新聞
+
+○12月8日 [JR馬喰町駅の突き落とし事件「朝から晩まで抗日映画」小池都知事が中国について発言しました](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE80RllIZmNZWkl5MlIyN25CbG9INE9wcU55Qk1SWEJDVlpsLVlNb0d3NHlLZG5PMnRTVkhaNmxOWVlQUEZHQ2RzaXEyQk93eXhrSDdvZDd1a1FsZk1IZi01MlQzTUZMbjg?oc=5) やさしい朝日新聞
 
 【東京都知事（小池百合子）】
 
