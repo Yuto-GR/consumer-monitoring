@@ -1,4 +1,4 @@
-更新日時: 2026年12月10日（木）20:49 JST
+更新日時: 2026年12月11日（金）08:42 JST
 
 【ニュース】
 
@@ -7,8 +7,6 @@
 ○12月7日 [小池都知事の「かの国」発言 日中友好協会が抗議「ヘイトを助長」 「東京都」](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBJUm5EdUY1U1hBeW5CSTBzckptTENiaWFCTUc3T05GX2RneUhhNGUwOVh5SlVpMTFSTWo4NEMtVUgzOUZjMWlEN1I0ZWI2N1lXa21IRnpNdndYYV9DRlpQYXdPTjJrVkU?oc=5) 朝日新聞
 
 ○12月7日 [中国、都知事発言に反論 突き落とし事件は「遺憾」 - 全国のニュース](https://news.google.com/rss/articles/CBMiVkFVX3lxTE82MVRZeG8yWTktZkpINDViMHZyOHZ3aHFPNjdfMEdBbDBFN0FxaXRSaGhTci1XTjNjemFxUUM1Z3pQbWFkOV9VdjdnYmZSekp1eUpneE93?oc=5) 佐賀新聞
-
-○12月7日 [中国、都知事発言に反論 突き落とし事件は「遺憾」](https://news.google.com/rss/articles/CBMiUEFVX3lxTE95akZlSVVPeU1GYThUS0ZKcWF4Q1BVNFJRODE0Yk8xZWQ5NlY2cFpZQ183Wi1saGVkNmhtUXd0QWtScG1jVG12aEN5bzJOM1B6?oc=5) 日本海新聞
 
 ○12月7日 [中国、都知事発言に反論](https://news.google.com/rss/articles/CBMieEFVX3lxTE4tamhQV3NiSXM1bjliSkx1RGlSVzc0THRjZWI3bjRCY0ZrUUFPcUpCdmhwX0JUSmlMaW85YXBCRmVsX0pEdDk5QlZzenlQSEFremhpVWwyenZXb1JqdzNMZ2hCVGVzaVlUSnBxZlVPTDdvYWNRUWRUWtIBhAFBVV95cUxNVVd0dGc2ZHdCbXVWeXNabGRfSHgtUjVJc1dDMFNrRGlUMW5rbk9CNms3OVpqRjRRWTFiVE1HM0djcDltMjhDOUZObmVfcXprblN4QmxvMzlaX3B6U19zSURXM29nblBuUkJpd09ndWFRaXFsVHU3X3AyY0ZXSDlRWlFOd04?oc=5) 大分合同新聞
 
@@ -26,9 +24,9 @@
 
 ○12月8日 [小池百合子知事「かの国では」発言の撤回応じず 都議会で質問されても答弁回避 「差別的言動」批判高まる](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1VQ1NHRjc2VTF2V3JlRzhreExYM2tOZWU3ZU1hNWYxWTkzNF9ZcWRjRDhYMEhhYVRtVXN0X2NfaFBxSWg1eldjVHZXbU1Fc2RvaklB?oc=5) 東京新聞
 
-○12月9日 [〈論戦 都議会〉代表質問 投機的取引抑制を民間に要請へ 都、マンション価格高騰受け方針 ホームドア「補助制度活用で加速」](https://news.google.com/rss/articles/CBMiU0FVX3lxTE0wc2xNOFpPUGxXN0ZuTV9UMGtJVUtqUFFLcXMwR2tZT2c3TWw0Ny01ODYxX0F4VUQzcGx0NjV3Qm9hWnhLVkVhVm9yZHhiVE1Wejhv?oc=5) 東京新聞
+○12月9日 [〈論戦 都議会〉代表質問 投機的取引抑制を民間に要請へ 都、マンション価格高騰受け方針 ホームドア「補助制度活用で加速」](https://news.google.com/rss/articles/CBMiYkFVX3lxTE9ZZUU2MnIyb3dUNVVYV2FJVkVybWVpU1R0eFJXZkpMRllHd2cwak5UMVFCRXBkWXJjb0pLeGZPbi1aV1NKUWhaSUktaEV4TUdDQ09SWGU3cjdVdFdadnlUV1VB?oc=5) 東京新聞
 
-○12月9日 [【社説】突き落とし事件での小池都知事の発言 排他意識、助長に懸念](https://news.google.com/rss/articles/CBMibkFVX3lxTE1nNDd5SzU1VVRnLWp4UUNjQXIydWFURFJfSFpTazdBTS1ySmhHaTQwbG5jTjl1am5ZN2preUFJZHBFQ0pueWVOejVhcUQxTjFTRFl0RmlsbW1tSWhXVW9XLThEaWZtMW1wYVJjeTd3?oc=5) 朝日新聞
+○12月9日 [【社説】突き落とし事件での小池都知事の発言 排他意識、助長に懸念](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE16QnZPMHBFS3ZFYWh2cWM3dkU3TkxRVEs1dGhoT0NHTjk4UURzZGhHQTQ5VVBfYWZiczR5MWR0am5kZnBfbG44czRGZHVsQ01WWExVMm5POVVEamJPUXd0ZjYydXRxaTg?oc=5) 朝日新聞
 
 ○12月9日 [「根本問題を理解していない」 偏在是正策で小池都知事が不快感](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9vUHBEcjBTSW5iMTVQMG9aZlg1SzF6Rmx2ZnJ2bFN1NU9jQ0dMR3U2ZXM4eDQ1RFhtbVVwakFLR0oyODlNWEVRRHBBemZ0M3JLc1pHUW1TeGJOeGJrVHR4cmdwYkdmUHVh?oc=5) 毎日新聞
 
