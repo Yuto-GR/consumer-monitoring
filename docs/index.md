@@ -1,30 +1,16 @@
-更新日時: 2026年12月11日（金）08:42 JST
+更新日時: 2026年12月11日（金）21:33 JST
 
 【ニュース】
 
-○12月7日 [「地方の成長につながらず」 税収偏在是正策巡り都知事](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9LMWRRN3gwbHlaVFN4T1hMd0dtTmlXc25YaWFjdGtNa2FjN19zeDdwTDhGOGtBSjNaZEIydW1NMkE0Tkc5M21RUjNtYnQzT0t2SUdQbUp3dlQ0cG9TY19GTTdBM25LRzVa?oc=5) 山陽新聞
-
-○12月7日 [小池都知事の「かの国」発言 日中友好協会が抗議「ヘイトを助長」 「東京都」](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBJUm5EdUY1U1hBeW5CSTBzckptTENiaWFCTUc3T05GX2RneUhhNGUwOVh5SlVpMTFSTWo4NEMtVUgzOUZjMWlEN1I0ZWI2N1lXa21IRnpNdndYYV9DRlpQYXdPTjJrVkU?oc=5) 朝日新聞
-
-○12月7日 [中国、都知事発言に反論 突き落とし事件は「遺憾」 - 全国のニュース](https://news.google.com/rss/articles/CBMiVkFVX3lxTE82MVRZeG8yWTktZkpINDViMHZyOHZ3aHFPNjdfMEdBbDBFN0FxaXRSaGhTci1XTjNjemFxUUM1Z3pQbWFkOV9VdjdnYmZSekp1eUpneE93?oc=5) 佐賀新聞
-
-○12月7日 [中国、都知事発言に反論](https://news.google.com/rss/articles/CBMieEFVX3lxTE4tamhQV3NiSXM1bjliSkx1RGlSVzc0THRjZWI3bjRCY0ZrUUFPcUpCdmhwX0JUSmlMaW85YXBCRmVsX0pEdDk5QlZzenlQSEFremhpVWwyenZXb1JqdzNMZ2hCVGVzaVlUSnBxZlVPTDdvYWNRUWRUWtIBhAFBVV95cUxNVVd0dGc2ZHdCbXVWeXNabGRfSHgtUjVJc1dDMFNrRGlUMW5rbk9CNms3OVpqRjRRWTFiVE1HM0djcDltMjhDOUZObmVfcXprblN4QmxvMzlaX3B6U19zSURXM29nblBuUkJpd09ndWFRaXFsVHU3X3AyY0ZXSDlRWlFOd04?oc=5) 大分合同新聞
-
-○12月7日 [日中友好協会が抗議声明 都知事発言「差別的」 - 全国のニュース](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBha0ROeUEySVdsZGRoZEIwcXZ2T1A0UU5XcU01Y3RmTTEwQUFRelNYQnZvZEN6TUhIblhYLUR3T2U5TEhOUHd6bVpzYlRqVXU3a1ExeFh3?oc=5) 佐賀新聞
-
-○12月7日 [小池百合子 若いころから人と違う道を選んできた](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1oaFdGR2dNNUE5azY5OXlwR0hHNE1CUWZyNXdnU0JjZzhOYnlGUTY0YzQzWGJvb0xtZnRIUUVCV3NBUTNCblh1QllWSmE0T205OFozcVI2MkQxdw?oc=5) 日本経済新聞
-
-○12月8日 [令和8年8月8日に婚姻届提出者が列 小池百合子東京都知事＆婚活アドバイザーの植草美幸さんが明かす](https://news.google.com/rss/articles/CBMiZEFVX3lxTE82UE9JZl9Sc2l6ZnByZjRsRU42VkxXSmpWa0tPc3JjS1BvRG1iYXFrLUlFbE1iYWtEZUl5QjVTMTc0X1piMHpFaWNEblowQ3pQWXJCN2UxSWZHbFBsby1PMFUtVkI?oc=5) 山陽新聞
+○12月8日 [小池都知事「スーツケース不法投棄対策で官民連携」 旅行者増で](https://news.google.com/rss/articles/CBMibEFVX3lxTE5yTHV0TVNqYW4tMnpFVTBqMXFFbjRoSm5ReWd2bTAySFB4eU0tOHZFakRrR3ZaaHo3Nk1FNGV3ZzRwNjdwWklIV3JFYWtHU0dVUzNGZHNGSFNIM1JySVRtcnhQUmNNWEdpTlVycA?oc=5) 日本経済新聞
 
 ○12月8日 [JR馬喰町駅の突き落とし事件「朝から晩まで抗日映画」小池都知事が中国について発言しました](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE80RllIZmNZWkl5MlIyN25CbG9INE9wcU55Qk1SWEJDVlpsLVlNb0d3NHlLZG5PMnRTVkhaNmxOWVlQUEZHQ2RzaXEyQk93eXhrSDdvZDd1a1FsZk1IZi01MlQzTUZMbjg?oc=5) やさしい朝日新聞
-
-○12月8日 [小池都知事「スーツケース不法投棄対策で官民連携」 旅行者増で](https://news.google.com/rss/articles/CBMibEFVX3lxTE5yTHV0TVNqYW4tMnpFVTBqMXFFbjRoSm5ReWd2bTAySFB4eU0tOHZFakRrR3ZaaHo3Nk1FNGV3ZzRwNjdwWklIV3JFYWtHU0dVUzNGZHNGSFNIM1JySVRtcnhQUmNNWEdpTlVycA?oc=5) 日本経済新聞
 
 ○12月8日 [東京都がマンション「投機的取引」抑制を要請へ、容積率緩和受けた事業者に…小池知事「住宅は生活の基盤」](https://news.google.com/rss/articles/CBMiZkFVX3lxTE5kUDhkV0ZSdzEzU2R6M1hwTnI4QUx5ZUhCY0RlZlUzQ1pTYldpZXZoREg1OXVvWFBla1ktbTVhQ2RLUDg1VzFqWlM0RzN6NF9ieVRpbTZjSmRCenEzdEQ0endGd282Zw?oc=5) 読売新聞
 
 ○12月8日 [小池百合子知事「かの国では」発言の撤回応じず 都議会で質問されても答弁回避 「差別的言動」批判高まる](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1VQ1NHRjc2VTF2V3JlRzhreExYM2tOZWU3ZU1hNWYxWTkzNF9ZcWRjRDhYMEhhYVRtVXN0X2NfaFBxSWg1eldjVHZXbU1Fc2RvaklB?oc=5) 東京新聞
 
-○12月9日 [〈論戦 都議会〉代表質問 投機的取引抑制を民間に要請へ 都、マンション価格高騰受け方針 ホームドア「補助制度活用で加速」](https://news.google.com/rss/articles/CBMiYkFVX3lxTE9ZZUU2MnIyb3dUNVVYV2FJVkVybWVpU1R0eFJXZkpMRllHd2cwak5UMVFCRXBkWXJjb0pLeGZPbi1aV1NKUWhaSUktaEV4TUdDQ09SWGU3cjdVdFdadnlUV1VB?oc=5) 東京新聞
+○12月9日 [〈論戦 都議会〉代表質問 投機的取引抑制を民間に要請へ 都、マンション価格高騰受け方針 ホームドア「補助制度活用で加速」](https://news.google.com/rss/articles/CBMiU0FVX3lxTE0wc2xNOFpPUGxXN0ZuTV9UMGtJVUtqUFFLcXMwR2tZT2c3TWw0Ny01ODYxX0F4VUQzcGx0NjV3Qm9hWnhLVkVhVm9yZHhiVE1Wejhv?oc=5) 東京新聞
 
 ○12月9日 [【社説】突き落とし事件での小池都知事の発言 排他意識、助長に懸念](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE16QnZPMHBFS3ZFYWh2cWM3dkU3TkxRVEs1dGhoT0NHTjk4UURzZGhHQTQ5VVBfYWZiczR5MWR0am5kZnBfbG44czRGZHVsQ01WWExVMm5POVVEamJPUXd0ZjYydXRxaTg?oc=5) 朝日新聞
 
@@ -38,11 +24,27 @@
 
 ○12月10日 [〈論戦 都議会〉一般質問 防災キットを全小学生に 小池知事「29年度末までに配布」](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5nQ1lRQ1NZU0VBUko4MHZrUGVnYWJ6d3dqWjh5SElpVkhEV1I3b01KTFBKaWhrWDl3STdIRGxJY2tYbFNPQmRwMWJ5ZUlHVnAtQlZr?oc=5) 東京新聞
 
-○12月10日 [横浜園芸博で「江戸の路地」再現、東京都が回遊型パビリオン…小池知事「絶好の機会」](https://news.google.com/rss/articles/CBMiZkFVX3lxTE1MUGphZWR5d2Z1WnBpWFlzUjNPWV80XzU0b1FWZDFXNld5TkUzSkhSSWF6RVVXMGJNRDlXUjRhaTVncURXeXFSZnFBZU54bURiWjk2YnJHSHN0VXJjUHpLVlhCZ1VLdw?oc=5) 読売新聞
+○12月11日 [小池知事「ファクトお伝えした」](https://news.google.com/rss/articles/CBMihAFBVV95cUxQN2tWQ252bmZiODZJM2dYUjF3Q3g1dEZGbzhCallRaW1GN0trWUg4a21UUkxtQ1B6dHYyT3oxcm5yck90REl0VTJJU1JDd2ZCTlhhZXdIRmQ2WldrMUVnY3ZOMUJMcEdlcl9CWl9Lc2d6aUs1ejZxWkQ1Z0pDZWs4YXIwRmfSAYQBQVVfeXFMUDdrVkNudm5mYjg2STNnWFIxd0N4NXRGRm84QmpZUWltRjdLa1lIOGttVFJMbUNQenR2Mk96MXJucnJPdERJdFUySVNSQ3dmQk5YYWV3SEZkNlpXazFFZ2N2TjFCTHBHZXJfQlpfS3NnemlLNXo2cVpENWdKQ2VrOGFyMEZn?oc=5) 大分合同新聞
+
+○12月11日 [「地方交付税の見直し必要」という小池都知事の主張、税源の偏在是正へ「論点すり替えだ」と埼玉県知事が反論](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9DRTNsOWNQd2xQTzRxQmNRQWo5dGFIZEU2VGwwa2dQcFhsQWF5WnJHNHI3cGN0OWNDNVplcUs5T0d5STRmM3hoMkUtdWFNZ2pldXZ1bzcxMllFUENTSm1xQTFqT2NOdw?oc=5) 読売新聞
+
+○12月11日 [静岡県の鈴木知事、小池都知事をけん制 税収の偏在是正巡り](https://news.google.com/rss/articles/CBMibEFVX3lxTE9VS29LcGhHREhOZnMyNUJkQ1RsaEZlLVYwckxORF9OdDFzWW1pbGRQZ1NMZHVfdzFTZFZNckhzOTBFV3B1WlpxMDFpMTNjVnFQc2RuZUV5QmFJa3o5RFVjRXNWbzBfWE5MLWpWYg?oc=5) 日本経済新聞
+
+○12月11日 [小池都知事「違和感抱かない日本人いない」 馬喰町事件に関連し発言](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9CVVZNSEJsWnk5Z0U2YUZDQlU0REwtd0tTTXpETFhXOWlDYWdMSmZfZmxhTE15dlduSng2T25GTUctLVE2TWRyT2liS2prUXpKa1NWMjUzNG9BTG56NlNjTWJqa0FtbzA?oc=5) 朝日新聞
+
+○12月11日 [小池百合子知事、海外視察は「都にプラス」 福岡県議会の不正問題に公金「見える化」強調](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9UODQ4V0trbUFnUUlzZGhCUDA3WGdhN3NhOHkwVU5jZmR3Slh3RDJ3djRNTTNzOWVSU1RZNU5mZ2NVTGFkN0w3RU05S0NZaVJ4SWdJ?oc=5) 東京新聞
+
+○12月11日 [小池都知事、会見途中で退席 馬喰町駅事件巡る発言への質問受け](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5DTDVqTUQ1WlBmZUFTWkhUUlVCY01vdC1JaTl5RGtOQUJrTWt1OVRoZGRudmtTenQyVUVBZTZiUkdLZTk2UFV1WGkwMjRobDdvLWI1Z21HX0pSQmNyVWJHbW4yZkI5QXE2?oc=5) 毎日新聞
+
+○12月11日 [「かの国」発言、小池百合子知事は撤回を…「差別の扇動」と批判するオンライン署名に賛同広がる](https://news.google.com/rss/articles/CBMiU0FVX3lxTE13V2txSUNSX2Q0cFBibkFCVThGVDl5OUpEajFwWWVNSkZoaEtpMEhQVnZ1bEd0Z1dvSlBKOTlKR2M4ME9aNkF1akc5c3ROU1NucnBz?oc=5) 東京新聞
+
+○12月11日 [小池都知事、法人事業税の国税化に反発 「地方税とは何かという話」](https://news.google.com/rss/articles/CBMibEFVX3lxTE0yRV9OZlhMLTl2VmFhU1lVMnA5RjNpTnBaQ3Fzcmw3TE52QWhzY0V3YlhrRHRDTlNmNnNoUU5lNklTWGhxd0lRRm5WM1ZfZHQ0VHFJQU9wY0JHZW1CQzI1R0VQM1JINjBQMmdFUg?oc=5) 日本経済新聞
 
 【東京都知事（小池百合子）】
 
-該当データなし
+○12月11日　[知事と区市町村長との意見交換の実施について](https://www.metro.tokyo.lg.jp/information/press/2026/10/2026100109)
+
+○12月11日　[福祉事業者と都知事との懇談を開催しました！福祉の仕事イメージアップキャンペーン](https://www.metro.tokyo.lg.jp/information/press/2026/12/2026121112)
 
 【東京都議会】
 
