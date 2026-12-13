@@ -1,16 +1,6 @@
-更新日時: 2026年12月13日（日）19:33 JST
+更新日時: 2026年12月14日（月）07:29 JST
 
 【ニュース】
-
-○12月9日 [「根本問題を理解していない」 偏在是正策で小池都知事が不快感](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9vUHBEcjBTSW5iMTVQMG9aZlg1SzF6Rmx2ZnJ2bFN1NU9jQ0dMR3U2ZXM4eDQ1RFhtbVVwakFLR0oyODlNWEVRRHBBemZ0M3JLc1pHUW1TeGJOeGJrVHR4cmdwYkdmUHVh?oc=5) 毎日新聞
-
-○12月10日 [（社説）小池知事の発言 排他意識 助長に懸念](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5JbVA1aVRHY0pYekNGR2lWR1pfX212OEVuZDl3VHl0dldBSmp6NnYtVU9rWjhCcDFuRlY1MVF2VzcyZUsxWHVVNnZBRUp4YnhfWnRiTDlkLVhHWnlh?oc=5) 朝日新聞
-
-○12月10日 [（社説）小池知事の発言 排他意識 助長に懸念](https://news.google.com/rss/articles/CBMibkFVX3lxTE4yc3Fucy1qZHl5bW1rQ0JUU2dTRS1zaUhkdzRxMWhyc1Y5N0xRV1NVM3JTckw5MFo0MWoxSDRtZFd6Um4zWVliaHF1X2dkRGJDNWxrZkRKcm9GaHJsU1hFa3p4U1FQTEtWcHNpZTBn?oc=5) 朝日新聞
-
-○12月10日 [〈論戦 都議会〉一般質問 全都立高と特別支援学校 隠しカメラ探知機配布 都教育庁 盗撮被害防止に活用](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBpbDVMYkp0a1lUTVBhWGQtajh3WU1VMVJLbWl1MnNnREwyRm5tdDBwQm42X1lRZG1MeHlLNmMzU0IzSFFWa3cxaVktWExNaEh6VnJ3?oc=5) 東京新聞
-
-○12月10日 [〈論戦 都議会〉一般質問 防災キットを全小学生に 小池知事「29年度末までに配布」](https://news.google.com/rss/articles/CBMiYkFVX3lxTE1JU2Y2eHdqRUxYVW15WWFNWXdxQnFiTlFVNXVFV2l4c280VUlBU0MxM3FVdXZhVUNSTFZmRWcwN0I1dmIxWVpVSThPOEY3dDdjdmN5dXN5cE5JOWpsa0FxMjFB?oc=5) 東京新聞
 
 ○12月11日 [小池知事「ファクトお伝えした」](https://news.google.com/rss/articles/CBMihAFBVV95cUxQN2tWQ252bmZiODZJM2dYUjF3Q3g1dEZGbzhCallRaW1GN0trWUg4a21UUkxtQ1B6dHYyT3oxcm5yck90REl0VTJJU1JDd2ZCTlhhZXdIRmQ2WldrMUVnY3ZOMUJMcEdlcl9CWl9Lc2d6aUs1ejZxWkQ1Z0pDZWs4YXIwRmfSAYQBQVVfeXFMUDdrVkNudm5mYjg2STNnWFIxd0N4NXRGRm84QmpZUWltRjdLa1lIOGttVFJMbUNQenR2Mk96MXJucnJPdERJdFUySVNSQ3dmQk5YYWV3SEZkNlpXazFFZ2N2TjFCTHBHZXJfQlpfS3NnemlLNXo2cVpENWdKQ2VrOGFyMEZn?oc=5) 大分合同新聞
 
@@ -30,9 +20,9 @@
 
 ○12月12日 [洋画家石田宗之さん(岡山) 日展で東京都知事賞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE02SUhVV3NoX0oxWnJCX0UtNThFUmRsc3R2MXcwZ05EaXlUTHdSZlpqeVlXTFFKNFlTcEg0OF91WER3a2YxX0tIbVhjMnhrMXJBbWc?oc=5) 山陽新聞
 
-○12月12日 [東京に集まる税収「死守したい」 再分配反対、都議会の超党派議連が自民・小野寺五典会長に申し入れ](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBQOVR1YWRFcUprOFB2bDdsek5WbE01WDQ0YXYxTTQwbVd2c1dJUV9PTkxOWXhucXVSdTlfR3MxbGNNZXZyTTc4a19MamtLV3JBX1FN?oc=5) 東京新聞
+○12月12日 [洋画家石田宗之さん(岡山) 日展で東京都知事賞](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1iT1d4Y2k1MEFUM1NvVjl2dWFQVlZsQjNtM2NJZzhGanMzR002TVdaV2VOVmpnQTdjRjA4UTgwRTBVWnJydlVNQi0yOV96UTJ1UmJCejRyMGo?oc=5) 山陽新聞
 
-○12月12日 [小池百合子 飛び込んでリスクとるのが私の生き方](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBiZVBNdE1rMkdFMUtTRDhwZWhFSjkwMHNmcW1XclZWVzlhajV4dDlFOEtadENfRHFPSDlaNFRpUjJ5Njdhb3ZzeTg4MTk1YkhteUNyaE93Um4ydw?oc=5) 日本経済新聞
+○12月12日 [東京に集まる税収「死守したい」 再分配反対、都議会の超党派議連が自民・小野寺五典会長に申し入れ](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBQOVR1YWRFcUprOFB2bDdsek5WbE01WDQ0YXYxTTQwbVd2c1dJUV9PTkxOWXhucXVSdTlfR3MxbGNNZXZyTTc4a19MamtLV3JBX1FN?oc=5) 東京新聞
 
 ○12月13日 [金も人も集まる東京は「ブラックホール」？ 偏在是正の要求に小池百合子知事は「断固反対」とバチバチ](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5DMk5adk8tazJFWHZMNmhJNzQtYlBfRlcyVzRHdXVnQnc2dVRpLXZYQW1pTWpKYXo3VGlwNUJERlBxdkVtS01ESkJKRjVwaXBod1E4?oc=5) 東京新聞
 
@@ -48,7 +38,7 @@
 
 【自民党東京都連（TOKYO自民党）】
 
-○12月7日　[〔公募情報〕北区議選（R9統一選）](https://www.tokyo-jimin.jp/2026/12/07/1-2/)
+該当データなし
 
 【都議会自民党】
 
