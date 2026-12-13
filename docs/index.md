@@ -1,10 +1,10 @@
-更新日時: 2026年12月13日（日）07:52 JST
+更新日時: 2026年12月13日（日）19:33 JST
 
 【ニュース】
 
-○12月9日 [【社説】突き落とし事件での小池都知事の発言 排他意識、助長に懸念](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE16QnZPMHBFS3ZFYWh2cWM3dkU3TkxRVEs1dGhoT0NHTjk4UURzZGhHQTQ5VVBfYWZiczR5MWR0am5kZnBfbG44czRGZHVsQ01WWExVMm5POVVEamJPUXd0ZjYydXRxaTg?oc=5) 朝日新聞
-
 ○12月9日 [「根本問題を理解していない」 偏在是正策で小池都知事が不快感](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9vUHBEcjBTSW5iMTVQMG9aZlg1SzF6Rmx2ZnJ2bFN1NU9jQ0dMR3U2ZXM4eDQ1RFhtbVVwakFLR0oyODlNWEVRRHBBemZ0M3JLc1pHUW1TeGJOeGJrVHR4cmdwYkdmUHVh?oc=5) 毎日新聞
+
+○12月10日 [（社説）小池知事の発言 排他意識 助長に懸念](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5JbVA1aVRHY0pYekNGR2lWR1pfX212OEVuZDl3VHl0dldBSmp6NnYtVU9rWjhCcDFuRlY1MVF2VzcyZUsxWHVVNnZBRUp4YnhfWnRiTDlkLVhHWnlh?oc=5) 朝日新聞
 
 ○12月10日 [（社説）小池知事の発言 排他意識 助長に懸念](https://news.google.com/rss/articles/CBMibkFVX3lxTE4yc3Fucy1qZHl5bW1rQ0JUU2dTRS1zaUhkdzRxMWhyc1Y5N0xRV1NVM3JTckw5MFo0MWoxSDRtZFd6Um4zWVliaHF1X2dkRGJDNWxrZkRKcm9GaHJsU1hFa3p4U1FQTEtWcHNpZTBn?oc=5) 朝日新聞
 
@@ -18,7 +18,7 @@
 
 ○12月11日 [小池都知事「違和感抱かない日本人いない」 馬喰町事件に関連し発言](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9CVVZNSEJsWnk5Z0U2YUZDQlU0REwtd0tTTXpETFhXOWlDYWdMSmZfZmxhTE15dlduSng2T25GTUctLVE2TWRyT2liS2prUXpKa1NWMjUzNG9BTG56NlNjTWJqa0FtbzA?oc=5) 朝日新聞
 
-○12月11日 [小池百合子知事、海外視察は「都にプラス」 福岡県議会の不正問題に公金「見える化」強調](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9UODQ4V0trbUFnUUlzZGhCUDA3WGdhN3NhOHkwVU5jZmR3Slh3RDJ3djRNTTNzOWVSU1RZNU5mZ2NVTGFkN0w3RU05S0NZaVJ4SWdJ?oc=5) 東京新聞
+○12月11日 [小池百合子知事、海外視察は「都にプラス」 福岡県議会の不正問題に公金「見える化」強調](https://news.google.com/rss/articles/CBMiZEFVX3lxTE00ckFGQWxscjFrMlhFenZkTkJJTkZvTXhFa0dySl9LNU9MLXZOcDNaN0Z6ZFBfbThOdmxPanV2c0JZT054RVBTdWRtYjM2WlFNOUFQaXc5S2NpWExtNDJhbUtta1g?oc=5) 東京新聞
 
 ○12月11日 [小池知事「この国をどうするか見えない」 偏在是正に改めて反対](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBSMXc4clVJSmwwNGd2MHV3MS11TTVJbWxSTktzR2tQdGFQZGZkdlNZbjVPeTBxcW43enlnN1k2OXNJY0lNLTBZSnc3X3lDYWVFY0JtYlFwcU80RTExalFHWUhVSS1ZOE9C?oc=5) 毎日新聞
 
@@ -30,9 +30,9 @@
 
 ○12月12日 [洋画家石田宗之さん(岡山) 日展で東京都知事賞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE02SUhVV3NoX0oxWnJCX0UtNThFUmRsc3R2MXcwZ05EaXlUTHdSZlpqeVlXTFFKNFlTcEg0OF91WER3a2YxX0tIbVhjMnhrMXJBbWc?oc=5) 山陽新聞
 
-○12月12日 [洋画家石田宗之さん(岡山) 日展で東京都知事賞](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1iT1d4Y2k1MEFUM1NvVjl2dWFQVlZsQjNtM2NJZzhGanMzR002TVdaV2VOVmpnQTdjRjA4UTgwRTBVWnJydlVNQi0yOV96UTJ1UmJCejRyMGo?oc=5) 山陽新聞
-
 ○12月12日 [東京に集まる税収「死守したい」 再分配反対、都議会の超党派議連が自民・小野寺五典会長に申し入れ](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBQOVR1YWRFcUprOFB2bDdsek5WbE01WDQ0YXYxTTQwbVd2c1dJUV9PTkxOWXhucXVSdTlfR3MxbGNNZXZyTTc4a19MamtLV3JBX1FN?oc=5) 東京新聞
+
+○12月12日 [小池百合子 飛び込んでリスクとるのが私の生き方](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBiZVBNdE1rMkdFMUtTRDhwZWhFSjkwMHNmcW1XclZWVzlhajV4dDlFOEtadENfRHFPSDlaNFRpUjJ5Njdhb3ZzeTg4MTk1YkhteUNyaE93Um4ydw?oc=5) 日本経済新聞
 
 ○12月13日 [金も人も集まる東京は「ブラックホール」？ 偏在是正の要求に小池百合子知事は「断固反対」とバチバチ](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5DMk5adk8tazJFWHZMNmhJNzQtYlBfRlcyVzRHdXVnQnc2dVRpLXZYQW1pTWpKYXo3VGlwNUJERlBxdkVtS01ESkJKRjVwaXBod1E4?oc=5) 東京新聞
 
