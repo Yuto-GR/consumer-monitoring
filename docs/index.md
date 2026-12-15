@@ -1,4 +1,4 @@
-更新日時: 2026年12月14日（月）20:17 JST
+更新日時: 2026年12月15日（火）12:04 JST
 
 【ニュース】
 
@@ -28,15 +28,11 @@
 
 ○12月14日 [小池都知事と細野防災相が面会 首都直下地震への備えで連携](https://news.google.com/rss/articles/CBMigAFBVV95cUxNSkR2eDlNMVp2RjFlMW5GU0FKT1ZOWGsyaFpFQVVOQ2N1aUlkcmN6R05ZVVEyaTAtd1BpU1pqOWxZY0R6ZzJDTlU4M19OaXllU19mYnRSLWstY3RsbjZVYjN1cFV1NkxBOF9lNThZNkFzcU1WUUo0WmpkYU9CSmRDeQ?oc=5) 建通新聞
 
-○12月14日 [プレスリリース：［田村淳のキキタイ！］都議会主要5会派議員討論会 巨大噴水整備で賛否・お台場にカジノ誘致は？"都の臨海部開発”を考える（PR TIMES）](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5GbFJEV01kTTZBNjNMcWIwVkUyU2o5WHV2enZ1NnVYekE0X3ZraFVlTmltM0pWVGhXOXB2YnN0blg0ZkRmZjFuZjZWRXFDbndIQWlWZVpLd1RQcUVGUXhRTS1CZjQ3clV1?oc=5) 毎日新聞
+○12月15日 [ルート、事業費など質疑 多摩モノ町田・八王子延伸 都議会都市整備委](https://news.google.com/rss/articles/CBMigAFBVV95cUxPc1FsVzBpeE1KaGplNHdhRzk0d1FqNXl2T0NDOXpFOTgydzZqYzA1MkwyQmdvUlJnNmdfb0wyeVVGenoxd0RBMEtXNmt3Q19xTEQxaTIwR1NQeDRZWkJMNlJqRXA3NFlCNU1BUEQ3c05sU3V4cTk2Y1pWS2dwdlA4Zg?oc=5) 建通新聞
 
 【東京都知事（小池百合子）】
 
 ○12月14日　[各種団体からの東京都予算に対する知事ヒアリングの実施について](https://www.metro.tokyo.lg.jp/information/press/2026/10/2026102104)
-
-○12月11日　[知事と区市町村長との意見交換の実施について](https://www.metro.tokyo.lg.jp/information/press/2026/10/2026100109)
-
-○12月11日　[福祉事業者と都知事との懇談を開催しました！福祉の仕事イメージアップキャンペーン](https://www.metro.tokyo.lg.jp/information/press/2026/12/2026121112)
 
 【東京都議会】
 
