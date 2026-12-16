@@ -1,4 +1,4 @@
-更新日時: 2026年12月16日（水）19:27 JST
+更新日時: 2026年12月17日（木）02:44 JST
 
 【ニュース】
 
@@ -16,7 +16,11 @@
 
 ○12月16日 [25年度の請求は２６１件 都知事部局のインフレスライド](https://news.google.com/rss/articles/CBMigAFBVV95cUxPYk1sbVJUOFliQm5aQVZoZmhEVXBJdW84eGFUcF9xSklnMXZGamdxZUhtRzJJZHhiU0Z0dHY2Z01neWVvckRIU2lET2tqaHpYZlRBdmo1UUEzYXlaWV9xZDl2VndBQW5YS0RhaVpCVGRYSTZiUmdCQVFGN2dlOWhsSA?oc=5) 建通新聞
 
+○12月16日 [東京都議会、拉致解決へ条例成立](https://news.google.com/rss/articles/CBMiZkFVX3lxTE5pakhRd2NxaGxLcHlaZmUzSmI2VlZTaGd3VHg4dVY0SEVJbTZOcmZXLW4zQks3aE5JM0VubEh1MXM3U25kSFpjbjNFd0dxYno0c0dxdjFDQnNvcGtTcHI1VG1uS1Y3QQ?oc=5) 埼玉新聞
+
 ○12月16日 [東京都議会、常任委員会の終了時間を原則午後9時に 職員の負担減へ](https://news.google.com/rss/articles/CBMibEFVX3lxTE5TMjlfQUNQZDVVQWtZLWxvclFnRkZrdjdId2V5NmhMVUxhTzMtWnAzSEdUenR6SVRkZUo0a3UtTHBPdDNnaW8xUUpkM2hWeFpuYTNPRlBQaEJiZm5XcGxtSmFQTTVvUWFPRU8wUQ?oc=5) 日本経済新聞
+
+○12月16日 [税収の偏在是正巡り、高市首相と小池都知事が17日にも会談へ](https://news.google.com/rss/articles/CBMiaEFVX3lxTE51WnZsTWkzM2VVYk91dDNvU0xSMWotYjRmcEpIVzFEVFpsQi1Halp2bS1SRU1jNnVqT2JxS2xuRWZhbFJSMlc3eGhqZllSZi1OWWdqc1lZaFl0TWZPRlo1QnFoS1NLVXVM?oc=5) 毎日新聞
 
 【東京都知事（小池百合子）】
 
