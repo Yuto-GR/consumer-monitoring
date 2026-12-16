@@ -1,10 +1,6 @@
-更新日時: 2026年12月16日（水）02:19 JST
+更新日時: 2026年12月16日（水）11:44 JST
 
 【ニュース】
-
-○12月12日 [洋画家石田宗之さん(岡山) 日展で東京都知事賞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE02SUhVV3NoX0oxWnJCX0UtNThFUmRsc3R2MXcwZ05EaXlUTHdSZlpqeVlXTFFKNFlTcEg0OF91WER3a2YxX0tIbVhjMnhrMXJBbWc?oc=5) 山陽新聞
-
-○12月12日 [東京に集まる税収「死守したい」 再分配反対、都議会の超党派議連が自民・小野寺五典会長に申し入れ](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBQOVR1YWRFcUprOFB2bDdsek5WbE01WDQ0YXYxTTQwbVd2c1dJUV9PTkxOWXhucXVSdTlfR3MxbGNNZXZyTTc4a19MamtLV3JBX1FN?oc=5) 東京新聞
 
 ○12月12日 [小池百合子 飛び込んでリスクとるのが私の生き方](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBiZVBNdE1rMkdFMUtTRDhwZWhFSjkwMHNmcW1XclZWVzlhajV4dDlFOEtadENfRHFPSDlaNFRpUjJ5Njdhb3ZzeTg4MTk1YkhteUNyaE93Um4ydw?oc=5) 日本経済新聞
 
@@ -19,6 +15,8 @@
 ○12月15日 [ルート、事業費など質疑 多摩モノ町田・八王子延伸 都議会都市整備委](https://news.google.com/rss/articles/CBMigAFBVV95cUxPc1FsVzBpeE1KaGplNHdhRzk0d1FqNXl2T0NDOXpFOTgydzZqYzA1MkwyQmdvUlJnNmdfb0wyeVVGenoxd0RBMEtXNmt3Q19xTEQxaTIwR1NQeDRZWkJMNlJqRXA3NFlCNU1BUEQ3c05sU3V4cTk2Y1pWS2dwdlA4Zg?oc=5) 建通新聞
 
 ○12月15日 [洋画家石田宗之さん(岡山) 日展で東京都知事賞](https://news.google.com/rss/articles/CBMid0FVX3lxTE5hRXlES1FKcFREZ0FJcG5Eb3NyWm91bk1kbkNYRmdMdDRldGxmT3oxZjNHNGNpZzVfMmVNcTZIeFg0aGFiRHdCd1hzcUZTWEIzWktERDhnc1VFVjhJX1R3cHBneEt0RVdXdEdZMGFlTnVKRzJIbEFr?oc=5) 山陽新聞
+
+○12月15日 [行政のＡＩ改革、都がけん引役に 小池百合子知事、在任１０年](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBaT1kzd0Rfc1VtX1lkdWVja0JwbUcwUWdaNnV2V1I4a19uaV9jSy1hc0M2SUFDQnBuUUVUXzhuSVgtQzdnTHB6NXJuc01mN2hFc1JIZ2hxLVpZVDNndlhnS0I1cUpPdUU?oc=5) 山陽新聞
 
 【東京都知事（小池百合子）】
 
