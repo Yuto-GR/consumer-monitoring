@@ -1,14 +1,10 @@
-更新日時: 2026年12月16日（水）11:44 JST
+更新日時: 2026年12月16日（水）19:27 JST
 
 【ニュース】
-
-○12月12日 [小池百合子 飛び込んでリスクとるのが私の生き方](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBiZVBNdE1rMkdFMUtTRDhwZWhFSjkwMHNmcW1XclZWVzlhajV4dDlFOEtadENfRHFPSDlaNFRpUjJ5Njdhb3ZzeTg4MTk1YkhteUNyaE93Um4ydw?oc=5) 日本経済新聞
 
 ○12月13日 [金も人も集まる東京は「ブラックホール」？ 偏在是正の要求に小池百合子知事は「断固反対」とバチバチ](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5DMk5adk8tazJFWHZMNmhJNzQtYlBfRlcyVzRHdXVnQnc2dVRpLXZYQW1pTWpKYXo3VGlwNUJERlBxdkVtS01ESkJKRjVwaXBod1E4?oc=5) 東京新聞
 
 ○12月14日 [静岡知事「論点ずれている」 小池都知事の偏在是正巡る発言に](https://news.google.com/rss/articles/CBMiaEFVX3lxTE4zOHlOZW9fWXZkLW5OMHJGaG95V1E0NGszdGhBeEVfa1hMNDdYYlV2NlhRNEpaWEpqZzlKZVpoc2lzR053YUQwZVEtVHlFM3FGblVfc3VVVmFYb0JsM2ZxckhKMEswTWVq?oc=5) 毎日新聞
-
-○12月14日 [小池都知事と細野防災相が面会 首都直下地震への備えで連携](https://news.google.com/rss/articles/CBMigAFBVV95cUxNSkR2eDlNMVp2RjFlMW5GU0FKT1ZOWGsyaFpFQVVOQ2N1aUlkcmN6R05ZVVEyaTAtd1BpU1pqOWxZY0R6ZzJDTlU4M19OaXllU19mYnRSLWstY3RsbjZVYjN1cFV1NkxBOF9lNThZNkFzcU1WUUo0WmpkYU9CSmRDeQ?oc=5) 建通新聞
 
 ○12月15日 [小池百合子知事、福祉の魅力伝える再現ドラマに感銘「みんなの心が動いたエピソードが星の数ほど増えるように」](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5lNVZsazNiWnVHOWRfQkNueDZkVFEybmtkR2lTNjc5MmZZclZiYkg5TU1DUU9nU1J2VlN4NkRXM1lWVUlaN2lTeUNWamRDcjhLUVNuTjdLUDNValdRMlNZYWxPNkc?oc=5) 佐賀新聞
 
@@ -17,6 +13,10 @@
 ○12月15日 [洋画家石田宗之さん(岡山) 日展で東京都知事賞](https://news.google.com/rss/articles/CBMid0FVX3lxTE5hRXlES1FKcFREZ0FJcG5Eb3NyWm91bk1kbkNYRmdMdDRldGxmT3oxZjNHNGNpZzVfMmVNcTZIeFg0aGFiRHdCd1hzcUZTWEIzWktERDhnc1VFVjhJX1R3cHBneEt0RVdXdEdZMGFlTnVKRzJIbEFr?oc=5) 山陽新聞
 
 ○12月15日 [行政のＡＩ改革、都がけん引役に 小池百合子知事、在任１０年](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBaT1kzd0Rfc1VtX1lkdWVja0JwbUcwUWdaNnV2V1I4a19uaV9jSy1hc0M2SUFDQnBuUUVUXzhuSVgtQzdnTHB6NXJuc01mN2hFc1JIZ2hxLVpZVDNndlhnS0I1cUpPdUU?oc=5) 山陽新聞
+
+○12月16日 [25年度の請求は２６１件 都知事部局のインフレスライド](https://news.google.com/rss/articles/CBMigAFBVV95cUxPYk1sbVJUOFliQm5aQVZoZmhEVXBJdW84eGFUcF9xSklnMXZGamdxZUhtRzJJZHhiU0Z0dHY2Z01neWVvckRIU2lET2tqaHpYZlRBdmo1UUEzYXlaWV9xZDl2VndBQW5YS0RhaVpCVGRYSTZiUmdCQVFGN2dlOWhsSA?oc=5) 建通新聞
+
+○12月16日 [東京都議会、常任委員会の終了時間を原則午後9時に 職員の負担減へ](https://news.google.com/rss/articles/CBMibEFVX3lxTE5TMjlfQUNQZDVVQWtZLWxvclFnRkZrdjdId2V5NmhMVUxhTzMtWnAzSEdUenR6SVRkZUo0a3UtTHBPdDNnaW8xUUpkM2hWeFpuYTNPRlBQaEJiZm5XcGxtSmFQTTVvUWFPRU8wUQ?oc=5) 日本経済新聞
 
 【東京都知事（小池百合子）】
 
