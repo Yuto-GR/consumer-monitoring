@@ -1,8 +1,6 @@
-更新日時: 2026年12月17日（木）02:44 JST
+更新日時: 2026年12月17日（木）12:43 JST
 
 【ニュース】
-
-○12月13日 [金も人も集まる東京は「ブラックホール」？ 偏在是正の要求に小池百合子知事は「断固反対」とバチバチ](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5DMk5adk8tazJFWHZMNmhJNzQtYlBfRlcyVzRHdXVnQnc2dVRpLXZYQW1pTWpKYXo3VGlwNUJERlBxdkVtS01ESkJKRjVwaXBod1E4?oc=5) 東京新聞
 
 ○12月14日 [静岡知事「論点ずれている」 小池都知事の偏在是正巡る発言に](https://news.google.com/rss/articles/CBMiaEFVX3lxTE4zOHlOZW9fWXZkLW5OMHJGaG95V1E0NGszdGhBeEVfa1hMNDdYYlV2NlhRNEpaWEpqZzlKZVpoc2lzR053YUQwZVEtVHlFM3FGblVfc3VVVmFYb0JsM2ZxckhKMEswTWVq?oc=5) 毎日新聞
 
@@ -16,11 +14,21 @@
 
 ○12月16日 [25年度の請求は２６１件 都知事部局のインフレスライド](https://news.google.com/rss/articles/CBMigAFBVV95cUxPYk1sbVJUOFliQm5aQVZoZmhEVXBJdW84eGFUcF9xSklnMXZGamdxZUhtRzJJZHhiU0Z0dHY2Z01neWVvckRIU2lET2tqaHpYZlRBdmo1UUEzYXlaWV9xZDl2VndBQW5YS0RhaVpCVGRYSTZiUmdCQVFGN2dlOWhsSA?oc=5) 建通新聞
 
-○12月16日 [東京都議会、拉致解決へ条例成立](https://news.google.com/rss/articles/CBMiZkFVX3lxTE5pakhRd2NxaGxLcHlaZmUzSmI2VlZTaGd3VHg4dVY0SEVJbTZOcmZXLW4zQks3aE5JM0VubEh1MXM3U25kSFpjbjNFd0dxYno0c0dxdjFDQnNvcGtTcHI1VG1uS1Y3QQ?oc=5) 埼玉新聞
-
 ○12月16日 [東京都議会、常任委員会の終了時間を原則午後9時に 職員の負担減へ](https://news.google.com/rss/articles/CBMibEFVX3lxTE5TMjlfQUNQZDVVQWtZLWxvclFnRkZrdjdId2V5NmhMVUxhTzMtWnAzSEdUenR6SVRkZUo0a3UtTHBPdDNnaW8xUUpkM2hWeFpuYTNPRlBQaEJiZm5XcGxtSmFQTTVvUWFPRU8wUQ?oc=5) 日本経済新聞
 
 ○12月16日 [税収の偏在是正巡り、高市首相と小池都知事が17日にも会談へ](https://news.google.com/rss/articles/CBMiaEFVX3lxTE51WnZsTWkzM2VVYk91dDNvU0xSMWotYjRmcEpIVzFEVFpsQi1Halp2bS1SRU1jNnVqT2JxS2xuRWZhbFJSMlc3eGhqZllSZi1OWWdqc1lZaFl0TWZPRlo1QnFoS1NLVXVM?oc=5) 毎日新聞
+
+○12月17日 [「拉致」 完全解決を 都議会、推進条例案を可決 ／東京](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1STEo4S0tnRjNxakdpa1pNSFVvNU5ITG5LOEFUdVB4Y21abFpDaHBVWE83aEhuSkRiVzdlSWVnSTliNFQwNXZIRjJ4WC16TDdxU19XeGdXTXI5aUxLbUhtV3BwTElianN3?oc=5) 毎日新聞
+
+○12月17日 [新たなアニメの祭典「日本アニメアワード」2027年に始動 小池百合子都知事「東京都は、アニメとその担い手の皆様を、これからも力強く応援してまいります」](https://news.google.com/rss/articles/CBMib0FVX3lxTFBQMGpreThHYldVQndrWHF4TTN6bjJaTVdEOEhxS0E2V3ZReDZaejBWbXlUdTg5dnREZk5OdzhUNWpuME1pNnhJdndVNFMyT2hnU2hndzA5bURRTUdJRnRwZVUtTnNzOVhqWjhBREZDSQ?oc=5) 山陽新聞
+
+○12月17日 [〈論戦 都議会〉拉致解決 取り組み推進へ 被害者の帰国目指し条例案可決 家族会「SNSで若者に啓発」](https://news.google.com/rss/articles/CBMiU0FVX3lxTE8zbUFBTDRvWmNicmc3eVlhNDBMdHNIOV8tbVhLcFFaVlA5UEpHR3U0clQ0RG4zcmRXQUNNSFlnUURiUnVXdHBuanlLckpxd2xub0E0?oc=5) 東京新聞
+
+○12月17日 [〈論戦 都議会〉拉致解決 取り組み推進へ 被害者の帰国目指し条例案可決 家族会「SNSで若者に啓発」](https://news.google.com/rss/articles/CBMiYkFVX3lxTE1GQ1dVN3BUazFsaTFYR21zOVgxelNVRjJsQzZCT3lIVGtLQWJwMjItWG9ueC1pdGxQSzJfVG00QUUxT3JBLXFtZ0xwM0h5RUlXSjRvSDQzX1l6cEVlOFJtWnRB?oc=5) 東京新聞
+
+○12月17日 [拉致問題の解決目指す条例が成立 被害者家族も期待 都議会](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5xNnczc0xsSDhEeEFRRHRaZHItbWdCR2tpeWp5NVQ4NVoyQlBBSVZHTG5lM2M2elBaZzBOVXEwSHkxTEpqS2RkVUFYNko0Sm5IbXJ0bWZSMGU0VWF1aHVUVG4xQkhXcjQ?oc=5) 朝日新聞
+
+○12月17日 [小池都知事が高市首相と面会へ 「税の偏在是正」に反発、直接訴え 「予算・税制」](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8xQUg3V2dVb1lhc0RGU0ZldmVaRWNfVEZ3bkV4MFdNZ1h1MER3SjBwOVNZODdtblRBMlA2Mm5NQ3dFUEVjTHhiYmlsbDR2a1FWcDc3TFN6anp0bHBLa0Vlb3R1TWJVNmM?oc=5) 朝日新聞
 
 【東京都知事（小池百合子）】
 
