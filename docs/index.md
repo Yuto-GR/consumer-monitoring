@@ -1,8 +1,6 @@
-更新日時: 2026年12月18日（金）11:57 JST
+更新日時: 2026年12月18日（金）22:33 JST
 
 【ニュース】
-
-○12月15日 [小池百合子知事、福祉の魅力伝える再現ドラマに感銘「みんなの心が動いたエピソードが星の数ほど増えるように」](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5lNVZsazNiWnVHOWRfQkNueDZkVFEybmtkR2lTNjc5MmZZclZiYkg5TU1DUU9nU1J2VlN4NkRXM1lWVUlaN2lTeUNWamRDcjhLUVNuTjdLUDNValdRMlNZYWxPNkc?oc=5) 佐賀新聞
 
 ○12月15日 [ルート、事業費など質疑 多摩モノ町田・八王子延伸 都議会都市整備委](https://news.google.com/rss/articles/CBMigAFBVV95cUxPc1FsVzBpeE1KaGplNHdhRzk0d1FqNXl2T0NDOXpFOTgydzZqYzA1MkwyQmdvUlJnNmdfb0wyeVVGenoxd0RBMEtXNmt3Q19xTEQxaTIwR1NQeDRZWkJMNlJqRXA3NFlCNU1BUEQ3c05sU3V4cTk2Y1pWS2dwdlA4Zg?oc=5) 建通新聞
 
@@ -30,11 +28,7 @@
 
 ○12月17日 [高市首相と小池都知事が面会 税収の偏在是正巡り意見交換](https://news.google.com/rss/articles/CBMiaEFVX3lxTE80OVV4TE1kenlLdDZZakh2cUl1OGZNbzllNjAtdTZ1RnRvT2VsMWQ3eDh1TXY2N1BCTm1CMS1ZeC1jNlNDenNlajIzRHNORDZveWw5WkR1Y2pxSmR4NEx3X0Rld1djM09U?oc=5) 毎日新聞
 
-○12月17日 [偏在是正、高市首相・小池知事が合意](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1OVHVSbWlzOXBrOEVFbVFKUDdyQWgtUTdJVGVJMjRZTUFJQk5rWmVFMEtGX1hBQUhJLVBDWWhKV0FWdGFfMWNndlo2YTYzMFVFYjF1ZTVhSUJtOW54eHRZ?oc=5) シブヤ経済新聞
-
 ○12月17日 [偏在是正、高市首相・小池知事が合意](https://news.google.com/rss/articles/CBMiUEFVX3lxTE83Q0hBX1FUTEI4bEl4MmlIRVNTdUxTLS10N3VMZlpoODExOE9VWkJ6WEdiNDRCZW5odldCenp6NUdFOGUwbzc5QkItWGViMWlJ?oc=5) 佐賀経済新聞
-
-○12月17日 [「多摩川格差」小さくなる？ 法人事業税の地方配分割合を半分超まで引き上げへ 小池都知事が減収容認](https://news.google.com/rss/articles/CBMiYEFVX3lxTE91WmdnOUhCLUtRS2dQWlE4Y0pQMWl2NVNsbUJEcmgyRnVXZGRnRjJSYU83VzNoWUJ5T2ZsMzFUZ0F5cmlfeTNvS29iZHVkemxoYVJyTHJCVlZOLU5OY2ZYZg?oc=5) 東京新聞
 
 ○12月17日 [東京都の小池百合子知事、自民都連参与に 会長「緊密な連携」強調](https://news.google.com/rss/articles/CBMibEFVX3lxTFBETm5QNUR6VFZnQjlRYmJhejV1ZTVQd2xXVEpnQ1VZNW5NdjY4TGNpMC1UNmhEd05kaWZvdUFJWndEaERfWXltcDRPd05CRU15R1M4d0JWQXdRZEY5S3BSalNRa01qY2Iwby1tWQ?oc=5) 日本経済新聞
 
@@ -42,15 +36,23 @@
 
 ○12月17日 [法人事業税の地方再配分、４８００億円追加で合意…高市首相と小池都知事が会談](https://news.google.com/rss/articles/CBMiZkFVX3lxTE5OaXZ4Um9KOFR2NDBBdF9pWUxqY01YMml6X19hLUVqQjdORTN3MllHVnJWdXJuOVM2SUpTQUhLVVNBWWtjUFQ4b2I3TVlBMDJYenQyeVdnV3VpSldOcEs4aXlLcDc3UQ?oc=5) 読売新聞
 
-○12月18日 [交付税見直し、首相「手付ける」 都知事に伝達｜社会｜全国のニュース](https://news.google.com/rss/articles/CBMiV0FVX3lxTFBrTU1velg2SE1pZGotTDF6NkdCa1MwME9MS3c0bnQ5ZzA3WVNDOENrQ1RxTWtEaVpSLXdxa0ZwRV85TFJjMHJsMldqVENMQ1J6aDRERjNqbw?oc=5) 北國新聞
+○12月18日 [税収「偏在是正」、自民都連が小池知事とタッグで首相裁定に…再配分「防衛ライン」５０００億円守る](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9ONENhcXlxempNWExRTENqNHBqd0Z4M2hNdlVvRmVUZG1GM21jbFBRNU1vamRHcFZyVURRUkF1QnItX19SSmppSWkwSlY1cXJPQnV5clpyOWc5dFRQX1h2NVdZenM5QQ?oc=5) 読売新聞
+
+○12月18日 [交付税見直し、首相「手付ける」 都知事に伝達｜社会｜全国のニュース｜富山新聞](https://news.google.com/rss/articles/CBMiWkFVX3lxTE91TW1aS1hXVVh2cnRnTkhPYTY2OXlQd3ZZcW5LaDZVNnpuVWhXQVNZS05waVpWRDFROUt6R0RSazVmTjNnbzJQaS10M1dJeko1amF0bjRMcHo2dw?oc=5) 北國新聞
 
 ○12月18日 [小池知事、自民都連参与に｜四国新聞WEB朝刊](https://news.google.com/rss/articles/CBMid0FVX3lxTFBxOXJDLS1VOXVYLWFmSjRvWW1nWHZXYUlrWjhUU3NMaF8wWmpqR1duNTJRS2dRTW1NSXp5MzhyTkRfTFV1WGxySkdMRXYtcWtmZjVRSEU3c3daQTRiRE5weGY0Nk45ZVNSUVE4aXpYY05IT0h2ZHZN0gF8QVVfeXFMTloxckVSQ1dBdzFmVDRzNVRXLUM0aENJMW9YVWJqQ0FqTzkzcXdaOVhTaGhqNmNkcmFuYWtwSjU1QzBEYXB2MVZodmk2NEJ1OWFyZFdwbDE0eWhJaEJQbWhiTEZYQnByUXZMX0VTNDEtX3pVTlF2NnlXSThnWA?oc=5) 四国新聞
 
-○12月18日 [常任委終了、夜9時めど合意 都議会のあり方検討会](https://news.google.com/rss/articles/CBMiYkFVX3lxTE94TGlpbEFMalB4c01wYTlkSUIyZHpQNXlId3E4LWE3WFhyZTl5NVhoWkJXV2FobnIxbjhFTzNpOVFPTDhTYUhNbHdLT2FrODdCZ3dNWHo4YS1fQ1ZQMGg0MnRR?oc=5) 東京新聞
+○12月18日 [小池百合子知事が自民都連の参与に就任…都民ファーストの会との利益相反は「私に任せて」](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1keFJPYURVa2ZrYThDNmFLWjlvZGxWZFBIWnVydVl6eGJMTk5MMTRvblViakZXc3VQQ2x0a2hOUFNocEZlXzVqd2oxNHhMV3hlQmlZ?oc=5) 東京新聞
+
+○12月18日 [小池知事、鉄道網などインフラ協力「率直に評価」 偏在是正は「不合理」](https://news.google.com/rss/articles/CBMibEFVX3lxTE9nRDJoSVFZZEc0SHBIN0tuZ0doTE96b1N3S0U4dF9MOUlPcGlVeGhsSzl1amlmT1dyQ1R6WE5Cd1l0aWVhSGkyaE5YQ2JxSTZaSjM3cDZYZ0UzbVcxMXNheFVkNG5wOGprX09ZQQ?oc=5) 日本経済新聞
+
+○12月18日 [経済プラス：税収偏在是正で自民内に亀裂 背景に小池知事と都連の「蜜月」](https://news.google.com/rss/articles/CBMiaEFVX3lxTFAtcWpOVjg4OWV4R2cyaWxHb09tOE5JUG9NTXNleDNERGZBRy1VMmRMcUttZU9OVzI3VFpLRnZnc29Ob1J2SDJ2RHNqRVlpdkJyT3V3d1cyazR1eE1sQXhyWFF1dDVCQnNV?oc=5) 毎日新聞
 
 【東京都知事（小池百合子）】
 
-該当データなし
+○12月18日　[知事の海外出張について](https://www.metro.tokyo.lg.jp/information/press/2026/12/2026121815)
+
+○12月18日　[令和9年度与党税制改正大綱等に関する知事コメント](https://www.metro.tokyo.lg.jp/information/press/2026/12/2026121811)
 
 【東京都議会】
 
