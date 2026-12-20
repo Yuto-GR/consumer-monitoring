@@ -1,10 +1,10 @@
-更新日時: 2026年12月19日（土）21:54 JST
+更新日時: 2026年12月20日（日）11:38 JST
 
 【ニュース】
 
-○12月16日 [東京都議会、拉致解決へ条例成立](https://news.google.com/rss/articles/CBMiZkFVX3lxTE5pakhRd2NxaGxLcHlaZmUzSmI2VlZTaGd3VHg4dVY0SEVJbTZOcmZXLW4zQks3aE5JM0VubEh1MXM3U25kSFpjbjNFd0dxYno0c0dxdjFDQnNvcGtTcHI1VG1uS1Y3QQ?oc=5) 埼玉新聞
-
 ○12月16日 [【写真・画像】東京都議会、拉致解決へ条例成立 風化させず機運醸成 - 全国のニュース](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBnSDhTVmRtZUx1T0pmMXJ1amFhdk1zQjNhNndvRXc1N2RXVDUyTk5mdjNQbk80Wmg4ckI0NFNMR01DSldhVTZfd3J6TkVjMkZqV2I0TEhOM2hkeWU2MHdEdGlkVFY?oc=5) 佐賀新聞
+
+○12月16日 [東京都議会、拉致解決へ条例成立](https://news.google.com/rss/articles/CBMiZkFVX3lxTE5pakhRd2NxaGxLcHlaZmUzSmI2VlZTaGd3VHg4dVY0SEVJbTZOcmZXLW4zQks3aE5JM0VubEh1MXM3U25kSFpjbjNFd0dxYno0c0dxdjFDQnNvcGtTcHI1VG1uS1Y3QQ?oc=5) 埼玉新聞
 
 ○12月16日 [東京都議会、常任委員会の終了時間を原則午後9時に 職員の負担減へ](https://news.google.com/rss/articles/CBMibEFVX3lxTE5TMjlfQUNQZDVVQWtZLWxvclFnRkZrdjdId2V5NmhMVUxhTzMtWnAzSEdUenR6SVRkZUo0a3UtTHBPdDNnaW8xUUpkM2hWeFpuYTNPRlBQaEJiZm5XcGxtSmFQTTVvUWFPRU8wUQ?oc=5) 日本経済新聞
 
@@ -39,8 +39,6 @@
 ○12月18日 [税収「偏在是正」、自民都連が小池知事とタッグで首相裁定に…再配分「防衛ライン」５０００億円守る](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9ONENhcXlxempNWExRTENqNHBqd0Z4M2hNdlVvRmVUZG1GM21jbFBRNU1vamRHcFZyVURRUkF1QnItX19SSmppSWkwSlY1cXJPQnV5clpyOWc5dFRQX1h2NVdZenM5QQ?oc=5) 読売新聞
 
 ○12月18日 [交付税見直し、首相「手付ける」 都知事に伝達｜社会｜全国のニュース｜富山新聞](https://news.google.com/rss/articles/CBMiWkFVX3lxTE91TW1aS1hXVVh2cnRnTkhPYTY2OXlQd3ZZcW5LaDZVNnpuVWhXQVNZS05waVpWRDFROUt6R0RSazVmTjNnbzJQaS10M1dJeko1amF0bjRMcHo2dw?oc=5) 北國新聞
-
-○12月18日 [小池知事、自民都連参与に｜四国新聞WEB朝刊](https://news.google.com/rss/articles/CBMid0FVX3lxTFBxOXJDLS1VOXVYLWFmSjRvWW1nWHZXYUlrWjhUU3NMaF8wWmpqR1duNTJRS2dRTW1NSXp5MzhyTkRfTFV1WGxySkdMRXYtcWtmZjVRSEU3c3daQTRiRE5weGY0Nk45ZVNSUVE4aXpYY05IT0h2ZHZN0gF8QVVfeXFMTloxckVSQ1dBdzFmVDRzNVRXLUM0aENJMW9YVWJqQ0FqTzkzcXdaOVhTaGhqNmNkcmFuYWtwSjU1QzBEYXB2MVZodmk2NEJ1OWFyZFdwbDE0eWhJaEJQbWhiTEZYQnByUXZMX0VTNDEtX3pVTlF2NnlXSThnWA?oc=5) 四国新聞
 
 ○12月18日 [小池百合子知事が自民都連の参与に就任…都民ファーストの会との利益相反は「私に任せて」](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1keFJPYURVa2ZrYThDNmFLWjlvZGxWZFBIWnVydVl6eGJMTk5MMTRvblViakZXc3VQQ2x0a2hOUFNocEZlXzVqd2oxNHhMV3hlQmlZ?oc=5) 東京新聞
 
