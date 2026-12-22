@@ -1,12 +1,6 @@
-更新日時: 2026年12月22日（火）13:38 JST
+更新日時: 2026年12月22日（火）23:44 JST
 
 【ニュース】
-
-○12月18日 [小池百合子知事が自民都連の参与に就任…都民ファーストの会との利益相反は「私に任せて」](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1keFJPYURVa2ZrYThDNmFLWjlvZGxWZFBIWnVydVl6eGJMTk5MMTRvblViakZXc3VQQ2x0a2hOUFNocEZlXzVqd2oxNHhMV3hlQmlZ?oc=5) 東京新聞
-
-○12月18日 [小池知事、鉄道網などインフラ協力「率直に評価」 偏在是正は「不合理」](https://news.google.com/rss/articles/CBMibEFVX3lxTE9nRDJoSVFZZEc0SHBIN0tuZ0doTE96b1N3S0U4dF9MOUlPcGlVeGhsSzl1amlmT1dyQ1R6WE5Cd1l0aWVhSGkyaE5YQ2JxSTZaSjM3cDZYZ0UzbVcxMXNheFVkNG5wOGprX09ZQQ?oc=5) 日本経済新聞
-
-○12月18日 [経済プラス：税収偏在是正で自民内に亀裂 背景に小池知事と都連の「蜜月」](https://news.google.com/rss/articles/CBMiaEFVX3lxTFAtcWpOVjg4OWV4R2cyaWxHb09tOE5JUG9NTXNleDNERGZBRy1VMmRMcUttZU9OVzI3VFpLRnZnc29Ob1J2SDJ2RHNqRVlpdkJyT3V3d1cyazR1eE1sQXhyWFF1dDVCQnNV?oc=5) 毎日新聞
 
 ○12月19日 [『銀河の一票』最終回、都知事選の結末＆“告発の手紙”の真相明らかに【あらすじ】](https://news.google.com/rss/articles/CBMib0FVX3lxTE5RcHM3VGhVQmowNWN2QUFOUTIweHRHMWMwY05ZV2RsMjJFMk5Ia0tHRUNJRTdiTzRPYWZ3LUtVZElkeWJZU3VhRmN5c0tFOVFOc3VNREdiYk9Mcmt2NTBuak9Zd2RhN2dmb2dpZFM2VQ?oc=5) 山陽新聞
 
