@@ -1,14 +1,10 @@
-更新日時: 2026年12月25日（金）12:40 JST
+更新日時: 2026年12月25日（金）23:28 JST
 
 【ニュース】
-
-○12月21日 [都議会各会派、小池百合子都知事に27年度予算の要望 福祉や住宅政策で](https://news.google.com/rss/articles/CBMibEFVX3lxTE9zR0duZFRZa1BzTjRXOV96VGVwX0ppcWlaWXNEQTNLSFF1aVZQX1VqSDBsSV8zVEh3SVBzdTZRT3FQWXprc1AweGE1YXlQd09hQ1pLcHlRLWVPSzF1Um50blJKV1VKcnJ5elhVdA?oc=5) 日本経済新聞
 
 ○12月22日 [都の来年度予算 都議会各会派が要望 福祉、教育、物価対策、生活支援など](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBkQmxETnNjM2g4WTg5V0pJT1J4Q0NVQ2hkbTBrWmN0UkJtc3dUZUtCLUJIdG4tR0UyWW5CSS05MV9NRWRtYjNMWFQ0MjlPci1VUG1V?oc=5) 東京新聞
 
 ○12月22日 [小池百合子知事「かの国」発言 問題は属性への悪意感じさせる「差別的言動」〈都政ウオッチ〉](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5kOXRsenBVMEhiNE9CZTRCM2xHcTNiWTg0SGtJTDZpUWZaajBDY2JDUmZCbWZVOGdZVlo4VkJxeTZMSjFyMmZXUHpQQjRaZXQya3Fz?oc=5) 東京新聞
-
-○12月23日 [小池百合子知事、福祉の魅力伝える再現ドラマに感銘「みんなの心が動いたエピソードが星の数ほど増えるように」](https://news.google.com/rss/articles/CBMiXkFVX3lxTE4waHJLZW13U05NUWdkeDFzdTZvQWNzUEV1b0o5c2NWSUlCYmNJNHpaWmhBYnlnX0ppMll2Q3lPcTh0M1dpWHdnWHN4dFZibnA0RU50Tm1wMGlmSzg2ZVE?oc=5) 山陽新聞
 
 ○12月23日 [『銀河の一票』最終回、都知事選の結末＆“告発の手紙”の真相明らかに【あらすじ】](https://news.google.com/rss/articles/CBMidEFVX3lxTFBnVFlESHpxNTFVLTc5LVNMRl9xR2UtYnJLS3RmVHFLaTZOVnU3UTBER3c3REdtZnhqZUJCNXV1ZEFGNDlwSTcxWVc0MWpXMDR5eW5DNWRRYV9qTXBMQ0p3NXhiSVVkZzd6dU1HdURzVVp6MWky?oc=5) 山陽新聞
 
@@ -16,17 +12,31 @@
 
 ○12月23日 [洋画家石田宗之さん(岡山) 日展で東京都知事賞](https://news.google.com/rss/articles/CBMid0FVX3lxTE5hRXlES1FKcFREZ0FJcG5Eb3NyWm91bk1kbkNYRmdMdDRldGxmT3oxZjNHNGNpZzVfMmVNcTZIeFg0aGFiRHdCd1hzcUZTWEIzWktERDhnc1VFVjhJX1R3cHBneEt0RVdXdEdZMGFlTnVKRzJIbEFr?oc=5) 山陽新聞
 
+○12月23日 [洋画家石田宗之さん(岡山) 日展で東京都知事賞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE02SUhVV3NoX0oxWnJCX0UtNThFUmRsc3R2MXcwZ05EaXlUTHdSZlpqeVlXTFFKNFlTcEg0OF91WER3a2YxX0tIbVhjMnhrMXJBbWc?oc=5) 山陽新聞
+
 ○12月24日 [令和8年8月8日に婚姻届提出者が列 小池百合子東京都知事＆婚活アドバイザーの植草美幸さんが明かす](https://news.google.com/rss/articles/CBMiZEFVX3lxTE82UE9JZl9Sc2l6ZnByZjRsRU42VkxXSmpWa0tPc3JjS1BvRG1iYXFrLUlFbE1iYWtEZUl5QjVTMTc0X1piMHpFaWNEblowQ3pQWXJCN2UxSWZHbFBsby1PMFUtVkI?oc=5) 山陽新聞
 
 ○12月24日 [台東学童都知事杯 池雪ジュニアストロング サヨナラＶ](https://news.google.com/rss/articles/CBMiU0FVX3lxTFB4S2N0OVVXVGtaMC1Sdi1QLWpLVUNPNzFtM3R5bjVmYzJRVmRoN1ZobFM3WEljOUxUWDg1bmM1d3pxdFhkX1hMb0ZrMjFyalVZSThj?oc=5) 東京新聞
 
 ○12月25日 [みんなの広場：小池都知事の発言は軽率＝無職・二宮力・65](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5lUWY5cG8xaWRKUzFicDlKai1EbHlsX2FqdnBXWnY5VGJQVjFaVWVkVGwxMmdpYWxWb3N2Rms3bjl0aVN3ZWtGSzlPZFlnZlRRbHh4NkdmTm9QWkktbzhEOUs2eDVqMjZs?oc=5) 毎日新聞
 
+○12月25日 [小池百合子知事、福祉の魅力伝える再現ドラマに感銘「みんなの心が動いたエピソードが星の数ほど増えるように」](https://news.google.com/rss/articles/CBMidEFVX3lxTE8yRDcybGktZldPWGs5RF8wdVp0T3ZYZ1Ryd0NENWQyYmNuNm5xVHd1Z3RtVXNnMzJKTDM1NnM0d1Y2bVlPOHZvX1BoRnRCM08tczVDR3lqMGhQa1pSN0xXQnA3WVNuSGVqRnRLblFsMEVUX0hQ?oc=5) 山陽新聞
+
+○12月25日 [小池百合子知事に「東京の課題」尋ねたら…AI巡る米中との差に言及 国策の「罰ゲーム」指摘も](https://news.google.com/rss/articles/CBMiU0FVX3lxTE45UUJkN2d0bHFNbl8tWl9DNXJxQ1hWVjRMNFdfNWtua3h5emhUSVZTV2pkQW5YOHJaTW80QS1nZWYyN0RRX2NHZWZNbjFlUmhZVFc4?oc=5) 東京新聞
+
 ○12月25日 [小池知事インタビュー 「ディープテック」事業化支援 都民の「安全・安心」を確実に推進](https://news.google.com/rss/articles/CBMiYkFVX3lxTE41cEg4YUNvakZsREphang4RGsxNkN5VVk4M2t5dTFJSG1ObngzcHptX1BjOUpDZlNmWDF2OEpSWUd3QmF0Q044RTF3UFlOYm5mR1FDdGpqX3FEUzZ2NFRqa1V3?oc=5) 東京新聞
+
+○12月25日 [大任町要望のIR誘致、福岡県が国への申請見送り「準備間に合わず」](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBPbmJQWG9CdFNHQzNtclUwaGIwM09hamVBam5yRVJTUk01S2hCcUt0ZC1aV19wSlZvTWlkTmN1eC11a3F5UnFTZG5jcVZiSWtCQl9ocEF6Q3U1aGJpcHZnaURSNG9CZms?oc=5) 朝日新聞
 
 ○12月25日 [大任町要望のIR誘致、福岡県が国への申請見送り「準備間に合わず」](https://news.google.com/rss/articles/CBMibkFVX3lxTE0yWXVtdElaWXhiaXdwVlJ4bGNkRlhjd21BNUUxQ3dPdVBnaXR4dWV4Z0RGU1lEVVlYRktrSUt3bEJwX3Nnc21OQjQ3MDN4UTFucDVaSHpPZC02bmVLTm10QkJmd2JMZ2FQU2hxbHpB?oc=5) 朝日新聞
 
-○12月25日 [小池百合子知事に「東京の課題」尋ねたら…AI巡る米中との差に言及 国策の「罰ゲーム」指摘も](https://news.google.com/rss/articles/CBMiU0FVX3lxTE45UUJkN2d0bHFNbl8tWl9DNXJxQ1hWVjRMNFdfNWtua3h5emhUSVZTV2pkQW5YOHJaTW80QS1nZWYyN0RRX2NHZWZNbjFlUmhZVFc4?oc=5) 東京新聞
+○12月25日 [福岡県、大任町IR誘致で国への申請見送り 準備間に合わないと判断](https://news.google.com/rss/articles/CBMibEFVX3lxTE1SUlBROUxraGhpelRlMFVWNkc5dnY4djJzWlNLY05lNUx5ck1Hd0VfX0RSUUpVdWJCcnZTV1IxUGlrcEZ6Wi0tR0tOU0xfb3lJQkNXMFlDQjRpWnZsNGdWYUNqVkRhcjJkcFh1cA?oc=5) 日本経済新聞
+
+○12月25日 [「北海道にIR誘致を」迫る経済界 鈴木直道知事側が突きつけた要求 「北海道」](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1XZ2dNN2RtUW0zTEZ6WUU5bFNqYjIzOVhXemZxLThXOWRsVE1iR3V3b045TkJIMG5wMUZjQnFwYWpVcFc5QXREM3RTOW5aTjk0OUo4dGpxMmFkUExyczYyc2tzWnoyMzg?oc=5) 朝日新聞
+
+○12月25日 [「一心不乱で取り組んできた10年」と語った小池百合子知事が選んだ「今年の1文字」は](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9objFCdUpSMDdFd05WNWpaY2hpeVctNlpNdGNsdEw5S2RzX2w2MWx0enFJUlZFVGhKemNDZWJsaVBHSUJBV19GYnN0U2pZRDduOHFj?oc=5) 東京新聞
+
+○12月25日 [小池知事「まったりとしている」 大学定員の「23区規制」巡り](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9jRmxYclVQbk83ZzI4UWNJS3pfWUI0dllWQ3dtVTNVOGMzS0Z4am5oOV91NXhDT0syQ0ZzdGZBLUJCUjNlQ2NGWGVZY0tpaHVBYlRTZnpxdUZROUdMbGpJeHc1czdXemxw?oc=5) 毎日新聞
 
 【東京都知事（小池百合子）】
 
