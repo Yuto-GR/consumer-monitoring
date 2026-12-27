@@ -1,4 +1,4 @@
-更新日時: 2026年12月27日（日）12:07 JST
+更新日時: 2026年12月27日（日）23:09 JST
 
 【ニュース】
 
@@ -6,15 +6,13 @@
 
 ○12月24日 [台東学童都知事杯 池雪ジュニアストロング サヨナラＶ](https://news.google.com/rss/articles/CBMiU0FVX3lxTFB4S2N0OVVXVGtaMC1Sdi1QLWpLVUNPNzFtM3R5bjVmYzJRVmRoN1ZobFM3WEljOUxUWDg1bmM1d3pxdFhkX1hMb0ZrMjFyalVZSThj?oc=5) 東京新聞
 
-○12月24日 [小池百合子 若いころから人と違う道を選んできた](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1oaFdGR2dNNUE5azY5OXlwR0hHNE1CUWZyNXdnU0JjZzhOYnlGUTY0YzQzWGJvb0xtZnRIUUVCV3NBUTNCblh1QllWSmE0T205OFozcVI2MkQxdw?oc=5) 日本経済新聞
-
 ○12月25日 [みんなの広場：小池都知事の発言は軽率＝無職・二宮力・65](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5lUWY5cG8xaWRKUzFicDlKai1EbHlsX2FqdnBXWnY5VGJQVjFaVWVkVGwxMmdpYWxWb3N2Rms3bjl0aVN3ZWtGSzlPZFlnZlRRbHh4NkdmTm9QWkktbzhEOUs2eDVqMjZs?oc=5) 毎日新聞
-
-○12月25日 [小池百合子知事に「東京の課題」尋ねたら…AI巡る米中との差に言及 国策の「罰ゲーム」指摘も](https://news.google.com/rss/articles/CBMiU0FVX3lxTE45UUJkN2d0bHFNbl8tWl9DNXJxQ1hWVjRMNFdfNWtua3h5emhUSVZTV2pkQW5YOHJaTW80QS1nZWYyN0RRX2NHZWZNbjFlUmhZVFc4?oc=5) 東京新聞
 
 ○12月25日 [小池知事インタビュー 「ディープテック」事業化支援 都民の「安全・安心」を確実に推進](https://news.google.com/rss/articles/CBMiYkFVX3lxTE41cEg4YUNvakZsREphang4RGsxNkN5VVk4M2t5dTFJSG1ObngzcHptX1BjOUpDZlNmWDF2OEpSWUd3QmF0Q044RTF3UFlOYm5mR1FDdGpqX3FEUzZ2NFRqa1V3?oc=5) 東京新聞
 
 ○12月25日 [大任町要望のIR誘致、福岡県が国への申請見送り「準備間に合わず」](https://news.google.com/rss/articles/CBMibkFVX3lxTE0yWXVtdElaWXhiaXdwVlJ4bGNkRlhjd21BNUUxQ3dPdVBnaXR4dWV4Z0RGU1lEVVlYRktrSUt3bEJwX3Nnc21OQjQ3MDN4UTFucDVaSHpPZC02bmVLTm10QkJmd2JMZ2FQU2hxbHpB?oc=5) 朝日新聞
+
+○12月25日 [大任町要望のIR誘致、福岡県が国への申請見送り「準備間に合わず」](https://news.google.com/rss/articles/CBMickFVX3lxTE5JV2FyMmpZMGpORkxaTUtzdm9HMEhGemNMZllIcEt1b3o2MVBfUWFqQmp5SDViUUVXNWxncW9hNVhDZTh5VGw2UTJJclpOZHlWMFJaeXU1VWRCejhVNzQtRC1uLWc3eml2cncyQWNDOFFTUQ?oc=5) 朝日新聞
 
 ○12月25日 [福岡県、大任町IR誘致で国への申請見送り 準備間に合わないと判断](https://news.google.com/rss/articles/CBMibEFVX3lxTE1SUlBROUxraGhpelRlMFVWNkc5dnY4djJzWlNLY05lNUx5ck1Hd0VfX0RSUUpVdWJCcnZTV1IxUGlrcEZ6Wi0tR0tOU0xfb3lJQkNXMFlDQjRpWnZsNGdWYUNqVkRhcjJkcFh1cA?oc=5) 日本経済新聞
 
