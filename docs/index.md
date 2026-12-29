@@ -1,12 +1,6 @@
-更新日時: 2026年12月29日（火）02:26 JST
+更新日時: 2026年12月29日（火）14:06 JST
 
 【ニュース】
-
-○12月25日 [大任町要望のIR誘致、福岡県が国への申請見送り「準備間に合わず」](https://news.google.com/rss/articles/CBMibkFVX3lxTE0yWXVtdElaWXhiaXdwVlJ4bGNkRlhjd21BNUUxQ3dPdVBnaXR4dWV4Z0RGU1lEVVlYRktrSUt3bEJwX3Nnc21OQjQ3MDN4UTFucDVaSHpPZC02bmVLTm10QkJmd2JMZ2FQU2hxbHpB?oc=5) 朝日新聞
-
-○12月25日 [大任町要望のIR誘致、福岡県が国への申請見送り「準備間に合わず」](https://news.google.com/rss/articles/CBMigwFBVV95cUxPMVoxYUZ3bm5SeGtwa3JXeWU5aEQ4WDF3VjdqRlZhVW1vR3NYNDBDdzZZdDlBaVNiRThmaHNoOWllM01ncGtLdUx6cEtqc0pjRUkzc1hvUFJScVM0d19ENE1HV3h4VjJJT3oyV28xSnJqaUxtRDFEVFhLRmdVejFRQVE1dw?oc=5) 朝日新聞
-
-○12月25日 [福岡県、大任町IR誘致で国への申請見送り 準備間に合わないと判断](https://news.google.com/rss/articles/CBMibEFVX3lxTE1SUlBROUxraGhpelRlMFVWNkc5dnY4djJzWlNLY05lNUx5ck1Hd0VfX0RSUUpVdWJCcnZTV1IxUGlrcEZ6Wi0tR0tOU0xfb3lJQkNXMFlDQjRpWnZsNGdWYUNqVkRhcjJkcFh1cA?oc=5) 日本経済新聞
 
 ○12月25日 [「北海道にIR誘致を」迫る経済界 鈴木直道知事側が突きつけた要求 「北海道」](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1XZ2dNN2RtUW0zTEZ6WUU5bFNqYjIzOVhXemZxLThXOWRsVE1iR3V3b045TkJIMG5wMUZjQnFwYWpVcFc5QXREM3RTOW5aTjk0OUo4dGpxMmFkUExyczYyc2tzWnoyMzg?oc=5) 朝日新聞
 
@@ -17,8 +11,6 @@
 ○12月25日 [東京の抹茶生産後押し 小池知事、２７年度予算に計上へ｜全国のニュース｜富山新聞](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1KMHE1bGs5UmdlRkRiZTBXS09QcFRYMnB2OFQ0ajBnNS1IV3ZnZVRsYXlHN0xoZGhUam9WTVJlTk16SU0zVW5VcERLcHV0emIzb1Vaai13aDBYUQ?oc=5) 北國新聞
 
 ○12月25日 [【写真】東京の抹茶生産後押し 小池知事、２７年度予算に計上へ](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5KZllYU3B1eDMyVHV4QkVPYS13bHZNamZ1X3dSTmtsaV9oRm5jZUhXazdXVE93V2p3TmdWcE1WQm1TRENJS2NJZ01HbTRMTmYzZ2F4T2RJNjd3ZTZ0RDZ6UExydno5ejQ?oc=5) 南日本新聞
-
-○12月25日 [東京の抹茶生産後押し 小池知事、２７年度予算に計上へ](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9HUGNTZ3hUSVdKWF9pdjl1ZDUxWGpNc1NkdFVUSGlUOExDTTViN2xmZzdjWnZEcEF5VXZGeXdZRGItTExDS2lERzlyNU1nOTNneFBzUXJ0TmllWmJfN3c3a2lsZ2YzZ0E?oc=5) 山陽新聞
 
 ○12月25日 [小池知事「まったりとしている」 大学定員の「23区規制」巡り](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9jRmxYclVQbk83ZzI4UWNJS3pfWUI0dllWQ3dtVTNVOGMzS0Z4am5oOV91NXhDT0syQ0ZzdGZBLUJCUjNlQ2NGWGVZY0tpaHVBYlRTZnpxdUZROUdMbGpJeHc1czdXemxw?oc=5) 毎日新聞
 
@@ -32,9 +24,13 @@
 
 ○12月28日 [小池知事が進める住宅への太陽光導入、助成金に過大申請が横行…「実質ゼロ」勧誘のワナも](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBYblY4cHdMbFJxOXhEcDk3SG9udjJyTExDM0ZiZ1lVc2pRMU9WUDZKenUzRHdScnFyU1pNbGZWMHMxUHNjbTZBZmdlbFlCQWtmY3ZZ?oc=5) 東京新聞
 
-○12月28日 [小池知事が進める住宅への太陽光導入、助成金に過大申請が横行…「実質ゼロ」勧誘のワナも](https://news.google.com/rss/articles/CBMiZEFVX3lxTE52c1B6VGY1ZjBKQU9sVFBQY29IQ1lYakNjWnBoNjRwaEhPNEVSYjFIU0t6ajhiN0JmU2tab1lKQUNrZVVfX1QzX1hhX003c2d3TkNPWlVDcmQ2cm1VQUdqU1FVOFc?oc=5) 東京新聞
+○12月28日 [東京の抹茶生産後押し 小池知事、２７年度予算に計上へ](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9HUGNTZ3hUSVdKWF9pdjl1ZDUxWGpNc1NkdFVUSGlUOExDTTViN2xmZzdjWnZEcEF5VXZGeXdZRGItTExDS2lERzlyNU1nOTNneFBzUXJ0TmllWmJfN3c3a2lsZ2YzZ0E?oc=5) 山陽新聞
 
 ○12月28日 [小池百合子・東京都知事、鉄道新線など整備「スピード感持って進める」](https://news.google.com/rss/articles/CBMibEFVX3lxTE4wRFdCMmhNbndUbV94WE1NdWRnamdldzQxU25kdnNhNEVnbXNoM3RZM20taG04UHZ5VmdDUnNlZFF2WkpxZXV4Wkt4NFdVZmxvc2F3TmtKeDZWMTdrN1hGR0lKTF9YdExWVWtnaA?oc=5) 日本経済新聞
+
+○12月29日 [新たなアニメの祭典「日本アニメアワード」2027年に始動 小池百合子都知事「東京都は、アニメとその担い手の皆様を、これからも力強く応援してまいります」](https://news.google.com/rss/articles/CBMihAFBVV95cUxNSzlNSEVsNnF4RFE4R1N4d0laZERoR0NYMF9heXN1VG1kSnRXeVEwdko4dlJNVFlLT2xqemFYckQzTk00WWJlaUcwZ1lVOUh6VXl6ZzhVUFFHTUU0WFFQVjVjUUZZd1dnNU14UXlFWF9XdXp0VXFFUFV5ZW56c3E5LTRPdUQ?oc=5) 山陽新聞
+
+○12月29日 [小池都知事、政府にJR中央線の複々線化を要望 毎日新聞インタ](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1Bd2lZQTZrMDFocGNPckpQRHNxQUxzaHVpcURMYkM1MnQ3cXZFOXJEVDVhQUtHSWVkSy1KLUd2bnNmdEI4azJVTjJYRmgtMFROWkxSd2h6aUJ3MUNsV0RrY0ZoTDY2ZlIx?oc=5) 毎日新聞
 
 【東京都知事（小池百合子）】
 
