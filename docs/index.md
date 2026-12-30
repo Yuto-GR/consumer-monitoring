@@ -1,4 +1,4 @@
-更新日時: 2026年12月30日（水）12:56 JST
+更新日時: 2026年12月30日（水）23:50 JST
 
 【ニュース】
 
@@ -18,11 +18,9 @@
 
 ○12月29日 [小池都知事、政府にJR中央線の複々線化を要望 毎日新聞インタ](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1Bd2lZQTZrMDFocGNPckpQRHNxQUxzaHVpcURMYkM1MnQ3cXZFOXJEVDVhQUtHSWVkSy1KLUd2bnNmdEI4azJVTjJYRmgtMFROWkxSd2h6aUJ3MUNsV0RrY0ZoTDY2ZlIx?oc=5) 毎日新聞
 
-○12月30日 [小池百合子都知事、映画のトークイベントに登壇「最後まで楽しんでいただきたい」](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9acjFvRkRJaFFxVXAxRmFYdlN6dVZIdnJyblZJRktMZlNYMkNicjR6ODhDWE54NnJyTU02cFdWN1Z3a01QaFMzQm5rZ01pdnRDRldUS1NHeTMwc2o2U2NGZU8yMWRUS1E?oc=5) 山陽新聞
+○12月30日 [小池知事、毎日新聞が年末インタビュー 鉄路や港、国に強化提案 「不合理」偏在是正には不快感 ／東京](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1NOXg3OGZGbzJScGpMbXFnUVNHekwzX1QzLThwX1cxeHVJdnYxYm1fM3NhRFlQUlMxT1JRMUFZQWtmS2lZdjB6d2dXRWRkbWswQlpGQXo2M0d3UUltaHl3SFQ1bzdnSmhn?oc=5) 毎日新聞
 
-○12月30日 [小池百合子知事、福祉の魅力伝える再現ドラマに感銘「みんなの心が動いたエピソードが星の数ほど増えるように」](https://news.google.com/rss/articles/CBMihgFBVV95cUxQMzM3ci1mRTlvWHo1NXlHbXhpVHA0RkdyYTJCTVJscVZLb1pzcUY2VVIwWHZKcldwTFlhQ1lhaG9QQWRKd2hYYktqYVpNUTUtWjdMSmdtdEFLVnNFV1pwTmZmSGNTWGFzMkt2cnpJLXVTMENsN1NRNEt6OGcxNENKUloyb3dZdw?oc=5) 山陽新聞
-
-○12月30日 [小池知事、毎日新聞が年末インタビュー 鉄路や港、国に強化提案 ／東京](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1NOXg3OGZGbzJScGpMbXFnUVNHekwzX1QzLThwX1cxeHVJdnYxYm1fM3NhRFlQUlMxT1JRMUFZQWtmS2lZdjB6d2dXRWRkbWswQlpGQXo2M0d3UUltaHl3SFQ1bzdnSmhn?oc=5) 毎日新聞
+○12月30日 [小池百合子知事、福祉の魅力伝える再現ドラマに感銘「みんなの心が動いたエピソードが星の数ほど増えるように」](https://news.google.com/rss/articles/CBMizgFBVV95cUxNb0l2cGw5bS0zSC03LTBGdmxMdmlIX3ZoMTlRRHh6Zmp3T2RlamwwTGkxWWFEWTQ5ZzczYzVDVXRMM19SRXlSbl8tTExDT09VRjFid01VSkxyRjZaMWZtT05DVFNGLWFBQlN5QjRNUVBQLVhGU3ctcWJrcEgzcXlNQ0VQZHFVSEk2N1ZMMGI0Nkt4UjYzOVFhLWVuOHVGZ0xjOTRTNWhWM2RnYnBoRTl1Ml9faFZXRkhzMVBuUndwcmp3MV84bFcwSTVPUzBYQQ?oc=5) 山陽新聞
 
 【東京都知事（小池百合子）】
 
