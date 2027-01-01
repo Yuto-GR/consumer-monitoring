@@ -1,12 +1,8 @@
-更新日時: 2027年1月1日（金）13:21 JST
+更新日時: 2027年1月2日（土）00:30 JST
 
 【ニュース】
 
-○12月28日 [小池百合子・東京都知事、鉄道新線など整備「スピード感持って進める」](https://news.google.com/rss/articles/CBMibEFVX3lxTE4wRFdCMmhNbndUbV94WE1NdWRnamdldzQxU25kdnNhNEVnbXNoM3RZM20taG04UHZ5VmdDUnNlZFF2WkpxZXV4Wkt4NFdVZmxvc2F3TmtKeDZWMTdrN1hGR0lKTF9YdExWVWtnaA?oc=5) 日本経済新聞
-
 ○12月29日 [小池都知事、政府にJR中央線の複々線化を要望 毎日新聞インタ](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1Bd2lZQTZrMDFocGNPckpQRHNxQUxzaHVpcURMYkM1MnQ3cXZFOXJEVDVhQUtHSWVkSy1KLUd2bnNmdEI4azJVTjJYRmgtMFROWkxSd2h6aUJ3MUNsV0RrY0ZoTDY2ZlIx?oc=5) 毎日新聞
-
-○12月29日 [観光地のポイ捨て「条例化含め検討」 小池都知事一問一答](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBzMm9iYzJGTG8wTFpEemktSFF4Xy1pVmM2UWRCUERUaWFFdmlJRV9pR1FLYmNQeDhualQwWDVoa1VxWEkzYXVxWnQ4MGxzQndfeUhKRjNqZzBOX01PWlVIYzhJSEVDYm83?oc=5) 毎日新聞
 
 ○12月29日 [洋画家石田宗之さん(岡山) 日展で東京都知事賞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE02SUhVV3NoX0oxWnJCX0UtNThFUmRsc3R2MXcwZ05EaXlUTHdSZlpqeVlXTFFKNFlTcEg0OF91WER3a2YxX0tIbVhjMnhrMXJBbWc?oc=5) 山陽新聞
 
