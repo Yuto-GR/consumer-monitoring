@@ -1,14 +1,8 @@
-更新日時: 2027年1月1日（金）00:00 JST
+更新日時: 2027年1月1日（金）13:21 JST
 
 【ニュース】
 
-○12月28日 [小池知事が進める住宅への太陽光導入、助成金に過大申請が横行…「実質ゼロ」勧誘のワナも](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBYblY4cHdMbFJxOXhEcDk3SG9udjJyTExDM0ZiZ1lVc2pRMU9WUDZKenUzRHdScnFyU1pNbGZWMHMxUHNjbTZBZmdlbFlCQWtmY3ZZ?oc=5) 東京新聞
-
-○12月28日 [東京の抹茶生産後押し 小池知事、２７年度予算に計上へ](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9HUGNTZ3hUSVdKWF9pdjl1ZDUxWGpNc1NkdFVUSGlUOExDTTViN2xmZzdjWnZEcEF5VXZGeXdZRGItTExDS2lERzlyNU1nOTNneFBzUXJ0TmllWmJfN3c3a2lsZ2YzZ0E?oc=5) 山陽新聞
-
 ○12月28日 [小池百合子・東京都知事、鉄道新線など整備「スピード感持って進める」](https://news.google.com/rss/articles/CBMibEFVX3lxTE4wRFdCMmhNbndUbV94WE1NdWRnamdldzQxU25kdnNhNEVnbXNoM3RZM20taG04UHZ5VmdDUnNlZFF2WkpxZXV4Wkt4NFdVZmxvc2F3TmtKeDZWMTdrN1hGR0lKTF9YdExWVWtnaA?oc=5) 日本経済新聞
-
-○12月29日 [新たなアニメの祭典「日本アニメアワード」2027年に始動 小池百合子都知事「東京都は、アニメとその担い手の皆様を、これからも力強く応援してまいります」](https://news.google.com/rss/articles/CBMihAFBVV95cUxNSzlNSEVsNnF4RFE4R1N4d0laZERoR0NYMF9heXN1VG1kSnRXeVEwdko4dlJNVFlLT2xqemFYckQzTk00WWJlaUcwZ1lVOUh6VXl6ZzhVUFFHTUU0WFFQVjVjUUZZd1dnNU14UXlFWF9XdXp0VXFFUFV5ZW56c3E5LTRPdUQ?oc=5) 山陽新聞
 
 ○12月29日 [小池都知事、政府にJR中央線の複々線化を要望 毎日新聞インタ](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1Bd2lZQTZrMDFocGNPckpQRHNxQUxzaHVpcURMYkM1MnQ3cXZFOXJEVDVhQUtHSWVkSy1KLUd2bnNmdEI4azJVTjJYRmgtMFROWkxSd2h6aUJ3MUNsV0RrY0ZoTDY2ZlIx?oc=5) 毎日新聞
 
@@ -26,7 +20,7 @@
 
 ○12月31日 [『銀河の一票』最終回、都知事選の結末＆“告発の手紙”の真相明らかに【あらすじ】](https://news.google.com/rss/articles/CBMidEFVX3lxTFBnVFlESHpxNTFVLTc5LVNMRl9xR2UtYnJLS3RmVHFLaTZOVnU3UTBER3c3REdtZnhqZUJCNXV1ZEFGNDlwSTcxWVc0MWpXMDR5eW5DNWRRYV9qTXBMQ0p3NXhiSVVkZzd6dU1HdURzVVp6MWky?oc=5) 山陽新聞
 
-○12月31日 [小池百合子知事、福祉の魅力伝える再現ドラマに感銘「みんなの心が動いたエピソードが星の数ほど増えるように」](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1IaWtoc2RyaURjWnV6OUR5aFMwSmY3MVFsdVZrdmlOX1dyYWtUUVU5elQ0bEdlWUVBUFZjQjNqSk00Nm5tX3BQYUhOQzJ5SFNkNV9QRkY3Y1piUXFoM0E?oc=5) 山陽新聞
+○12月31日 [小池百合子知事、福祉の魅力伝える再現ドラマに感銘「みんなの心が動いたエピソードが星の数ほど増えるように」](https://news.google.com/rss/articles/CBMikwFBVV95cUxPYkx0U0ViYTBoNzVRNVp2bGExUmYyTkJ0ZmhFNVMyYktVVXdhMFZnbFdZbGljRFAzeDQxenNJRVJGdjM2R0JyM2pfb1BMUGRPSU1Jd2gzUUJrakFpZmUwQ1V0b19LZ2k1X2p5OGo3cTgtSTgxcG1oRzdnWTZMZmMwUDUyVm1rMEp0d3Z6NlhQN0laLUk?oc=5) 山陽新聞
 
 【東京都知事（小池百合子）】
 
